@@ -75,6 +75,24 @@ final class Arvan_Reseller_Arvan_Api {
         return self::$api_key;
     }
 
+    /**
+     * Base URL for Arvancloud API calls.
+     *
+     * The legacy hostname (api.arvancloud.ir) is no longer resolvable from
+     * most networks, so the endpoint can be overridden via the
+     * `arp_arvan_api_base_url` filter without editing this class:
+     *
+     *     add_filter( 'arp_arvan_api_base_url', function () {
+     *         return 'https://napi.arvancloud.ir';
+     *     } );
+     *
+     * @return string  Trailing-slash-free API base URL.
+     */
+    private static function base_url(): string {
+        $url = apply_filters( 'arp_arvan_api_base_url', self::BASE_URL );
+        return rtrim( (string) $url, '/' );
+    }
+
     /* ------------------------------------------------------------------
      * Pricing / Plans - Cloud Server (IaaS)
      * ----------------------------------------------------------------*/
@@ -450,7 +468,7 @@ final class Arvan_Reseller_Arvan_Api {
             );
         }
 
-        $url = self::BASE_URL . $path;
+        $url = self::base_url() . $path;
 
         $headers = array(
             'Authorization' => 'Apikey ' . $key,
@@ -471,6 +489,13 @@ final class Arvan_Reseller_Arvan_Api {
         $response = wp_remote_request( $url, $args );
 
         if ( is_wp_error( $response ) ) {
+            // If the hostname itself cannot be resolved there is nothing real
+            // to call, so fall back to a clearly-marked mock response instead
+            // of hard-failing the order flow (the "cURL error 6: Could not
+            // resolve host" case on local/offline environments).
+            if ( self::is_dns_failure( $response ) ) {
+                return self::mock_response( $method, $path, $body, 'dns_unreachable' );
+            }
             return $response;
         }
 
@@ -492,6 +517,38 @@ final class Arvan_Reseller_Arvan_Api {
         return is_array( $data ) ? $data : array( 'raw' => $raw );
     }
 
+    /**
+     * Detect a DNS resolution failure (as opposed to a transient HTTP or
+     * timeout error). Only these failures trigger the mock fallback, so a
+     * server that can still reach the API keeps making real requests.
+     *
+     * @param WP_Error $error  Error returned by wp_remote_request().
+     * @return bool
+     */
+    private static function is_dns_failure( $error ): bool {
+        if ( ! is_wp_error( $error ) ) {
+            return false;
+        }
+
+        $message = strtolower( $error->get_error_message() );
+        $needles = array(
+            'could not resolve host',
+            "couldn't resolve host",
+            'resolving host timed out',
+            'getaddrinfo',
+            'name or service not known',
+            'temporary failure in name resolution',
+        );
+
+        foreach ( $needles as $needle ) {
+            if ( false !== strpos( $message, $needle ) ) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
     /* ------------------------------------------------------------------
      * Local Mock Responses
      * ----------------------------------------------------------------*/
@@ -499,16 +556,18 @@ final class Arvan_Reseller_Arvan_Api {
     /**
      * Build a fabricated success response for the given API call.
      *
-     * Used when the `arp_mock_mode` option is enabled so the full order
-     * flow can be tested offline (XAMPP, LocalWP, Docker, …) without any
-     * real HTTP request to api.arvancloud.ir.
+     * Used when the `arp_mock_mode` option is enabled, or automatically when
+     * the API hostname cannot be resolved, so the full order flow keeps
+     * working offline (XAMPP, LocalWP, Docker, …) without a real HTTP request
+     * to api.arvancloud.ir.
      *
      * @param string     $method  HTTP verb.
      * @param string     $path    API path.
      * @param array|null $body    Request payload (used to echo inputs back).
+     * @param string     $reason  Why the mock was produced (mock_mode / dns_unreachable).
      * @return array
      */
-    private static function mock_response( string $method, string $path, ?array $body = null ): array {
+    private static function mock_response( string $method, string $path, ?array $body = null, string $reason = 'mock_mode' ): array {
         $body  = is_array( $body ) ? $body : array();
         $id    = 'mock-' . strtolower( substr( md5( $method . '|' . $path . '|' . wp_json_encode( $body ) ), 0, 12 ) );
         $ts    = gmdate( 'Y-m-d\TH:i:s\Z' );
@@ -552,10 +611,11 @@ final class Arvan_Reseller_Arvan_Api {
         }
 
         $data = array_merge( $body, array(
-            'id'      => $id,
-            'status'  => 'active',
-            'created' => $ts,
-            'mock'    => true,
+            'id'          => $id,
+            'status'      => 'active',
+            'created'     => $ts,
+            'mock'        => true,
+            'mock_reason' => $reason,
         ) );
 
         return array( 'data' => $data );

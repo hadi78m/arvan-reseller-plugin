@@ -1,10 +1,11 @@
 <?php
 /**
  * Plugin Name: Arvan Reseller Plugin
- * Plugin URI:  https://example.com/arvan-reseller-plugin
+ * Plugin URI:  https://github.com/hadi78m/arvan-reseller-plugin
  * Description: Manage Arvan Cloud reselling: wallets, transactions, services, and usage logs — zero external dependencies.
  * Version:     1.0.0
- * Author:      Arvan Reseller
+ * Author:      hadii
+ * Author URI:  https://github.com/hadi78m
  * License:     GPL-2.0-or-later
  * Text Domain: arvan-reseller-plugin
  * Requires PHP: 7.4

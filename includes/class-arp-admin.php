@@ -1540,7 +1540,7 @@ final class Arvan_Reseller_Admin {
             $val ? ' checked' : '',
             esc_html__( 'Enable local mock responses for Arvancloud API (no real HTTP calls)', 'arvan-reseller-plugin' )
         );
-        echo '<p class="description">' . esc_html__( 'Use this in local development when api.arvancloud.ir is not reachable (e.g. DNS issues). When enabled, all API calls return fake success responses instead of making real HTTP requests.', 'arvan-reseller-plugin' ) . '</p>';
+        echo '<p class="description">' . esc_html__( 'Use this in local development when api.arvancloud.ir is not reachable. When enabled, all API calls return fake success responses instead of making real HTTP requests. If the API hostname cannot be resolved at all (DNS failure), the plugin falls back to mock responses automatically regardless of this setting.', 'arvan-reseller-plugin' ) . '</p>';
     }
 
     /* ── Branding: Logo ────────────────────────────────────────── */
