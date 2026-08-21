@@ -1,0 +1,903 @@
+# Translation of Arvan Reseller Plugin in Persian (Iran)
+# This file is distributed under the GPL-2.0-or-later license.
+msgid ""
+msgstr ""
+"Project-Id-Version: Arvan Reseller Plugin 1.0.0\n"
+"Report-Msgid-Bugs-To: https://example.com/arvan-reseller-plugin\n"
+"POT-Creation-Date: 2026-08-20 00:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Persian (Iran) <LL@li.org>\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Arvan Reseller Plugin\n"
+"X-Domain: arvan-reseller-plugin\n"
+
+# Admin
+msgid "Arvan Reseller"
+msgstr ""
+
+msgid "Arvan Reseller Settings"
+msgstr ""
+
+msgid "Arvan API Key"
+msgstr ""
+
+msgid "Reseller Margin (%)"
+msgstr ""
+
+msgid "Low Balance Alert Threshold"
+msgstr ""
+
+msgid "Your Arvan Cloud API key. Stored encrypted at rest."
+msgstr ""
+
+msgid "Markup applied on top of Arvan cost (0–20%)."
+msgstr ""
+
+msgid "Alert when any user wallet balance falls below this amount."
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "You do not have permission to access this page."
+msgstr ""
+
+# Access Token
+msgid "Access Token Validation"
+msgstr ""
+
+msgid "Access Token"
+msgstr ""
+
+msgid "Enter your authorized access token to activate reseller features. The token is verified against a secure hash file."
+msgstr ""
+
+msgid "Valid"
+msgstr ""
+
+msgid "Invalid or missing"
+msgstr ""
+
+msgid "Enter your authorized access token. This is validated against the secure hash file before activating reseller features."
+msgstr ""
+
+# API Keys
+msgid "Arvancloud API Keys"
+msgstr ""
+
+msgid "API Keys"
+msgstr ""
+
+msgid "Manage multiple Arvancloud API keys. Assign a label to each key for easy identification. The first active key is used for API calls."
+msgstr ""
+
+msgid "Label"
+msgstr ""
+
+msgid "No API keys added yet."
+msgstr ""
+
+msgid "Add multiple Arvancloud API keys with labels. The first key is used by default for all API calls."
+msgstr ""
+
+# Branding
+msgid "Branding & Business Info"
+msgstr ""
+
+msgid "Reseller Logo URL"
+msgstr ""
+
+msgid "Business Name"
+msgstr ""
+
+msgid "About Us"
+msgstr ""
+
+msgid "Contact Information"
+msgstr ""
+
+msgid "URL of your reseller logo. Recommended size: 200×60px."
+msgstr ""
+
+msgid "Your Business Name"
+msgstr ""
+
+msgid "Displayed on invoices, emails, and frontend pages."
+msgstr ""
+
+msgid "Tell your customers about your reseller business..."
+msgstr ""
+
+msgid "Short description shown on the frontend \"About\" section."
+msgstr ""
+
+msgid "Contact details displayed on emails and frontend. One per line."
+msgstr ""
+
+msgid "API key removed."
+msgstr ""
+
+# Gateway
+msgid "Please %slog in%s to view your wallet."
+msgstr ""
+
+msgid "Your balance is below the threshold."
+msgstr ""
+
+msgid "Current Balance:"
+msgstr ""
+
+msgid "Top Up Wallet (Simulation)"
+msgstr ""
+
+msgid "Top-up Amount:"
+msgstr ""
+
+msgid "Simulate Payment"
+msgstr ""
+
+msgid "← View Transaction History"
+msgstr ""
+
+msgid "Transaction History"
+msgstr ""
+
+msgid "No transactions found."
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Amount"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "← Back to Wallet"
+msgstr ""
+
+msgid "Simulated top-up payment"
+msgstr ""
+
+msgid "Successfully added %s to your wallet."
+msgstr ""
+
+msgid "Arvan Wallet"
+msgstr ""
+
+# Products
+msgid "Please %slog in%s to view plans."
+msgstr ""
+
+msgid "Arvan Virtual Server Plans"
+msgstr ""
+
+msgid "Reseller margin: %s%% on top of Arvan base price."
+msgstr ""
+
+msgid "Plan"
+msgstr ""
+
+msgid "CPU"
+msgstr ""
+
+msgid "RAM"
+msgstr ""
+
+msgid "Disk"
+msgstr ""
+
+msgid "Base Price"
+msgstr ""
+
+msgid "Final Price"
+msgstr ""
+
+msgid "%d cores"
+msgstr ""
+
+msgid "%d GB"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Please %slog in%s to place an order."
+msgstr ""
+
+msgid "Invalid product. Please choose from the"
+msgstr ""
+
+msgid "product list"
+msgstr ""
+
+msgid "Order:"
+msgstr ""
+
+msgid "Specifications"
+msgstr ""
+
+msgid "Arvan Base Price"
+msgstr ""
+
+msgid "Current Balance"
+msgstr ""
+
+msgid "Balance After Purchase"
+msgstr ""
+
+msgid "Confirm Purchase — %s"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Insufficient balance. You need %1$s but only have %2$s."
+msgstr ""
+
+msgid "Please %stop up your wallet%s."
+msgstr ""
+
+msgid "Security check failed."
+msgstr ""
+
+msgid "Invalid product."
+msgstr ""
+
+msgid "Order failed: %s"
+msgstr ""
+
+msgid "Service provisioned successfully! Resource ID: %s"
+msgstr ""
+
+msgid "My Services"
+msgstr ""
+
+msgid "You don't have any active services yet."
+msgstr ""
+
+msgid "View Plans"
+msgstr ""
+
+msgid "ID"
+msgstr ""
+
+msgid "Resource ID"
+msgstr ""
+
+msgid "Product"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Created"
+msgstr ""
+
+# CDN
+msgid "CDN Plans"
+msgstr ""
+
+msgid "CDN Basic"
+msgstr ""
+
+msgid "CDN Pro"
+msgstr ""
+
+msgid "CDN Enterprise"
+msgstr ""
+
+msgid "Order Now"
+msgstr ""
+
+msgid "month"
+msgstr ""
+
+msgid "Bandwidth"
+msgstr ""
+
+msgid "Invalid CDN plan selected."
+msgstr ""
+
+msgid "Invalid CDN plan."
+msgstr ""
+
+msgid "CDN service provisioned! Resource ID: %s"
+msgstr ""
+
+# Object Storage
+msgid "Object Storage Plans"
+msgstr ""
+
+msgid "Object Storage S"
+msgstr ""
+
+msgid "Object Storage M"
+msgstr ""
+
+msgid "Object Storage L"
+msgstr ""
+
+msgid "Object Storage XL"
+msgstr ""
+
+msgid "Storage"
+msgstr ""
+
+msgid "Invalid storage plan selected."
+msgstr ""
+
+msgid "Invalid storage plan."
+msgstr ""
+
+msgid "Object storage provisioned! Resource ID: %s"
+msgstr ""
+
+# VPS
+msgid "VPS Configurator"
+msgstr ""
+
+msgid "Update Price"
+msgstr ""
+
+msgid "Order Summary"
+msgstr ""
+
+msgid "Monthly Total"
+msgstr ""
+
+msgid "Invalid VPS configuration."
+msgstr ""
+
+msgid "VPS provisioned! Resource ID: %s"
+msgstr ""
+
+# Cron
+msgid "Usage: %1$s (%2$s)"
+msgstr ""
+
+msgid "[Arvan Reseller] Low balance warning — %.2f remaining"
+msgstr ""
+
+msgid "Hi %s,\n\n"
+msgstr ""
+
+msgid "Your wallet balance has dropped to %1$s, which is below your alert threshold of %2$s."
+msgstr ""
+
+msgid "Please top up your wallet to avoid service suspension."
+msgstr ""
+
+msgid "Thank you,\nArvan Reseller"
+msgstr ""
+
+msgid "[Arvan Reseller] Service deactivated — %s"
+msgstr ""
+
+msgid "Your %1$s (Resource: %2$s) has been automatically deactivated because your wallet balance is insufficient."
+msgstr ""
+
+msgid "To resume service, please top up your wallet. The service will be permanently terminated after %d hours if not reactivated."
+msgstr ""
+
+msgid "[Arvan Reseller] Service terminated — %s"
+msgstr ""
+
+msgid "Your %1$s (Resource: %2$s) has been permanently terminated due to prolonged insufficient balance."
+msgstr ""
+
+msgid "All data on this resource has been lost. If you wish to use the service again, please place a new order."
+msgstr ""
+
+# Agent Tools
+msgid "Authentication required. Please log in."
+msgstr ""
+
+msgid "Unknown tool: %s"
+msgstr ""
+
+msgid "Both \"domain\" and \"product_type\" are required."
+msgstr ""
+
+msgid "Invalid domain: %s"
+msgstr ""
+
+msgid "Unknown product type: %s"
+msgstr ""
+
+msgid "\"domain\" parameter is required."
+msgstr ""
+
+msgid "Amount must be a positive number."
+msgstr ""
+
+# Agent Runner
+msgid "Agent API is not configured. Please set the endpoint and key under Settings > Arvan Reseller."
+msgstr ""
+
+msgid "LLM returned an empty response."
+msgstr ""
+
+msgid "I reached the maximum number of tool-call iterations. Please try a simpler request."
+msgstr ""
+
+msgid "Max iterations (%d) reached."
+msgstr ""
+
+msgid "LLM API error (HTTP %d)."
+msgstr ""
+
+msgid "LLM returned invalid JSON."
+msgstr ""
+
+# Agent Shortcode
+msgid "Please log in to use the chat."
+msgstr ""
+
+msgid "Message cannot be empty."
+msgstr ""
+
+msgid "Arvan Smart Assistant"
+msgstr ""
+
+msgid "Hello! 👋 I'm the Arvan Smart Assistant. I can help you manage your services and wallet. How can I help you?"
+msgstr ""
+
+msgid "Type your message..."
+msgstr ""
+
+msgid "Send"
+msgstr ""
+
+msgid "Error processing server response."
+msgstr ""
+
+msgid "Unknown error."
+msgstr ""
+
+msgid "Connection error."
+msgstr ""
+
+msgid "Please %slog in%s to use the smart chat."
+msgstr ""
+
+# Services
+msgid "Refund: %s (no resource_id)"
+msgstr ""
+
+msgid "Arvancloud did not return a resource ID."
+msgstr ""
+
+msgid "Refund: %s (API failure)"
+msgstr ""
+
+msgid "Refund: %s (DB error)"
+msgstr ""
+
+msgid "Failed to save service record."
+msgstr ""
+
+msgid "Failed to insert usage log."
+msgstr ""
+
+# Wallet
+msgid "Credit amount must be positive."
+msgstr ""
+
+msgid "Debit amount must be positive."
+msgstr ""
+
+msgid "Insufficient wallet balance."
+msgstr ""
+
+msgid "Failed to update wallet balance."
+msgstr ""
+
+msgid "Failed to log transaction."
+msgstr ""
+
+# API
+msgid "Invalid domain provided."
+msgstr ""
+
+msgid "Arvancloud API key is not configured. Please set it under Settings > Arvan Reseller."
+msgstr ""
+
+# Plural
+msgid "%d wallet is below the low-balance threshold of %s."
+msgid_plural "%d wallets are below the low-balance threshold of %s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: Admin: Agent API
+msgid "Agent API (Smart Support)"
+msgstr ""
+
+msgid "Agent Endpoint URL"
+msgstr ""
+
+msgid "Agent API Key"
+msgstr ""
+
+msgid "Agent Model"
+msgstr ""
+
+msgid "Configure the LLM endpoint used by the Arvan Smart Assistant (agent chat)."
+msgstr ""
+
+msgid "OpenAI-compatible chat completions endpoint used by the agent (OpenAI, Gemini, or any compatible gateway)."
+msgstr ""
+
+msgid "Leave blank to keep the current key. Stored encrypted when ARP_ENCRYPTION_KEY is defined."
+msgstr ""
+
+msgid "Key set"
+msgstr ""
+
+msgid "Not set"
+msgstr ""
+
+msgid "Enter a new API key..."
+msgstr ""
+
+msgid "Model identifier sent to the agent endpoint (e.g. gpt-4o, gpt-4o-mini, gemini-2.0-flash)."
+msgstr ""
+
+#: Frontend: Agent Chat
+msgid "New Chat"
+msgstr ""
+
+msgid "Start a new conversation. The current chat history will be cleared."
+msgstr ""
+
+msgid "Start a new conversation? The current chat history will be cleared."
+msgstr ""
+
+#: Admin: Agent API (charge guards)
+msgid "Allow Agent Wallet Top-up"
+msgstr ""
+
+msgid "Max Top-up Amount per Request"
+msgstr ""
+
+msgid "Let the smart assistant credit user wallets (mock top-ups)."
+msgstr ""
+
+msgid "Recommended: OFF in production. When disabled, the agent refuses any wallet top-up request."
+msgstr ""
+
+msgid "units"
+msgstr ""
+
+msgid "Maximum amount a single top-up request may credit. 0 means unlimited."
+msgstr ""
+
+msgid "Wallet top-ups through the assistant are disabled by the administrator."
+msgstr ""
+
+msgid "Amount exceeds the allowed maximum of %1$s units per request."
+msgstr ""
+
+msgid "Confirmation required: ask the user to explicitly confirm charging %1$s units, then call wallet_charge_mock again with confirmed=true and the same amount."
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Your VPS has been ordered successfully!"
+msgstr ""
+
+msgid "Configuration"
+msgstr ""
+
+msgid "Amount charged"
+msgstr ""
+
+msgid "New balance"
+msgstr ""
+
+msgid "View My Services"
+msgstr ""
+
+msgid "Reseller Margin (%s%%)"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Cancel this service? This cannot be undone."
+msgstr ""
+
+msgid "Service not found."
+msgstr ""
+
+msgid "This service has already been cancelled."
+msgstr ""
+
+msgid "Service cancelled locally, but the provider reported: %s"
+msgstr ""
+
+msgid "Service cancelled successfully."
+msgstr ""
+
+msgid "%s refunded for unused time."
+msgstr ""
+
+msgid "Refund: %s (service cancelled)"
+msgstr ""
+
+msgid "Cancel Service"
+msgstr ""
+
+msgid "This service will be terminated and any unused time refunded to your wallet. This cannot be undone."
+msgstr ""
+
+msgid "Resource"
+msgstr ""
+
+msgid "Confirm Cancel"
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Add API Key"
+msgstr ""
+
+msgid "No API keys added yet. Use the button below to add your first Arvancloud key."
+msgstr ""
+
+msgid "Credentials"
+msgstr ""
+
+msgid "Smart Support Agent"
+msgstr ""
+
+msgid "Billing"
+msgstr ""
+
+msgid "Branding"
+msgstr ""
+
+msgid "Show or hide the conversation history."
+msgstr ""
+
+msgid "Floating Chat Icon"
+msgstr ""
+
+msgid "Show the floating smart-support chat icon on all plugin pages (except the chat page itself)."
+msgstr ""
+
+msgid "The icon opens the smart assistant chat in the bottom-right corner so users can chat from any store page."
+msgstr ""
+
+msgid "Open smart support chat"
+msgstr ""
+
+msgid "Floating Chat Icon Position"
+msgstr ""
+
+msgid "Bottom right"
+msgstr ""
+
+msgid "Bottom left"
+msgstr ""
+
+msgid "Which corner of the screen the floating chat icon (and its popup) sits in."
+msgstr ""
+
+msgid "Floating Chat Icon Color"
+msgstr ""
+
+msgid "Background color of the floating chat icon."
+msgstr ""
+
+msgid "Floating Chat Icon Size"
+msgstr ""
+
+msgid "Diameter of the round launcher button (36–96 px)."
+msgstr ""
+
+msgid "Floating Chat Icon Avatar"
+msgstr ""
+
+msgid "Emoji, short text, or an image URL shown on the icon. Empty or 🤖 falls back to the built-in SVG chat icon (always shown) — or pick any other preset from the dropdown suggestions."
+msgstr ""
+
+msgid "Login to chat"
+msgstr ""
+
+msgid "Hello! 👋 Please log in to chat with the smart support assistant."
+msgstr ""
+
+msgid "Icon color"
+msgstr ""
+
+msgid "Sound alerts"
+msgstr ""
+
+msgid "Reset position and color"
+msgstr ""
+
+msgid "New reply"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "The service is temporarily unavailable. Please try again later."
+msgstr ""
+
+msgid "The smart assistant is temporarily unavailable. Please try again later."
+msgstr ""
+
+msgid "Usage"
+msgstr ""
+
+msgid "Usage log"
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Deducted"
+msgstr ""
+
+msgid "Hourly rate"
+msgstr ""
+
+msgid "Monthly price"
+msgstr ""
+
+msgid "Total: %1$s · %2$d record(s)"
+msgstr ""
+
+msgid "No usage records yet — the hourly billing cron will record consumption here."
+msgstr ""
+
+msgid "Chat icon (SVG)"
+msgstr ""
+
+msgid "Chat bubble"
+msgstr ""
+
+msgid "Thought bubble"
+msgstr ""
+
+msgid "Headset"
+msgstr ""
+
+msgid "Envelope"
+msgstr ""
+
+msgid "Life buoy"
+msgstr ""
+
+msgid "Wave"
+msgstr ""
+
+msgid "Handshake"
+msgstr ""
+
+msgid "System notifications"
+msgstr ""
+
+msgid "You have a new reply from the smart support assistant."
+msgstr ""
+
+msgid "Demo: %d usage records inserted across your services."
+msgstr ""
+
+msgid "Simulate Usage (Demo)"
+msgstr ""
+
+msgid "No usage records yet — use the “Simulate Usage (Demo)” button to backfill hourly history."
+msgstr ""
+
+msgid "Smile"
+msgstr ""
+
+msgid "Light bulb"
+msgstr ""
+
+msgid "Icon preview"
+msgstr ""
+
+msgid "Click a preset above, or type any emoji, short text, or image URL. Empty uses the built-in 💬 icon (always shown)."
+msgstr ""
+
+msgid "Chat bubble (default)"
+msgstr ""
+
+msgid "Robot"
+msgstr ""
+
+msgid "All types"
+msgstr ""
+
+msgid "All directions"
+msgstr ""
+
+msgid "Credits"
+msgstr ""
+
+msgid "Debits"
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "The accounting cron ran manually — check the statuses below."
+msgstr ""
+
+msgid "Demo scenario complete: %1$d usage records backfilled, %2$d wallet(s) drained, %3$d service(s) suspended or terminated."
+msgstr ""
+
+msgid "Run Cron Now"
+msgstr ""
+
+msgid "Demo Scenario: 30 days + suspend/terminate"
+msgstr ""
+
+msgid "This will backfill 30 days of usage, drain wallets to 0 and run the cron (suspend/terminate). Continue?"
+msgstr ""
+
+msgid "Run Settlement Now"
+msgstr ""
+
+msgid "The daily settlement ran manually — see the Settlements page for the new record."
+msgstr ""
+
+msgid "Daily consumption (last 30 days)"
+msgstr ""
+
+msgid "Prev"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Reseller Report"
+msgstr ""
+
+msgid "Revenue (12 months)"
+msgstr ""
+
+msgid "Reseller Share"
+msgstr ""
+
+msgid "Margin"
+msgstr ""
+
+msgid "Usage Records"
+msgstr ""
+
+msgid "Monthly Revenue"
+msgstr ""
+
+msgid "Billed consumption per month (last 12 months)"
+msgstr ""
+
+msgid "No usage records yet — run the demo scenario or wait for the billing cron."
+msgstr ""
+
+msgid "Month"
+msgstr ""
+
+msgid "Revenue"
+msgstr ""

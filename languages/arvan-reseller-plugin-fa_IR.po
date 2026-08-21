@@ -1,0 +1,1423 @@
+# Persian (Iran) translation for Arvan Reseller Plugin
+# Copyright (C) 2026 Arvan Reseller
+# This file is distributed under the GPL-2.0-or-later.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Arvan Reseller Plugin 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-08-21 00:00+0330\n"
+"PO-Revision-Date: 2026-08-21 00:00+0330\n"
+"Last-Translator: Arvan Reseller <info@example.com>\n"
+"Language-Team: Persian\n"
+"Language: fa_IR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Codebuff\n"
+"X-Domain: arvan-reseller-plugin\n"
+
+#: Frontend: VPS Configurator
+msgid "Arvan Virtual Server Plans"
+msgstr "پلن‌های سرور مجازی آروان"
+
+msgid "Reseller margin: %s%% on top of Arvan base price."
+msgstr "حاشیه سود ریسلر: %s%% روی قیمت پایه آروان"
+
+msgid "Virtual Server"
+msgstr "سرور مجازی"
+
+msgid "/ month"
+msgstr "/ ماه"
+
+msgid "%d vCPU"
+msgstr "%d هسته پردازشی"
+
+msgid "%d GB RAM"
+msgstr "%d گیگابایت حافظه"
+
+msgid "%d GB SSD"
+msgstr "%d گیگابایت دیسک SSD"
+
+msgid "Order Now"
+msgstr "سفارش دهید"
+
+msgid "Order:"
+msgstr "سفارش:"
+
+msgid "Specifications"
+msgstr "مشخصات"
+
+msgid "Arvan Base Price"
+msgstr "قیمت پایه آروان"
+
+msgid "Current Balance"
+msgstr "موجودی فعلی"
+
+msgid "Final Price"
+msgstr "قیمت نهایی"
+
+msgid "Confirm Purchase — %s"
+msgstr "تأیید خرید — %s"
+
+msgid "Cancel"
+msgstr "لغو"
+
+msgid "Plan"
+msgstr "پلن"
+
+msgid "Invalid product. Please choose from the"
+msgstr "محصول نامعتبر است. لطفاً از"
+
+msgid "product list"
+msgstr "لیست محصولات"
+
+msgid "Insufficient balance. You need %1$s but only have %2$s."
+msgstr "موجودی کافی نیست. شما به %1$s نیاز دارید اما فقط %2$s دارید."
+
+#: Frontend: My Services
+msgid "My Services"
+msgstr "سرویس‌های من"
+
+msgid "ID"
+msgstr "شناسه"
+
+msgid "Resource ID"
+msgstr "شناسه منبع"
+
+msgid "Product"
+msgstr "محصول"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "Created"
+msgstr "تاریخ ایجاد"
+
+msgid "You don't have any active services yet."
+msgstr "شما هنوز هیچ سرویس فعالی ندارید."
+
+#: Frontend: Wallet
+msgid "Arvan Wallet"
+msgstr "کیف پول آروان"
+
+msgid "History"
+msgstr "تاریخچه"
+
+msgid "Top-up Amount"
+msgstr "مبلغ شارژ"
+
+msgid "Enter amount to simulate a top-up payment."
+msgstr "مبلغ شارژ را وارد کنید."
+
+msgid "Simulate Payment"
+msgstr "شبیه‌سازی پرداخت"
+
+msgid "Transaction History"
+msgstr "تاریخچه تراکنش‌ها"
+
+msgid "%d transactions"
+msgstr "%d تراکنش"
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "No transactions found."
+msgstr "تراکنشی یافت نشد."
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Amount"
+msgstr "مبلغ"
+
+msgid "Description"
+msgstr "توضیحات"
+
+msgid "Credit"
+msgstr "واریز"
+
+msgid "Debit"
+msgstr "برداشت"
+
+msgid "Successfully added %s to your wallet."
+msgstr "مبلغ %s با موفقیت به کیف پول شما اضافه شد."
+
+msgid "Credit amount must be positive."
+msgstr "مبلغ واریز باید مثبت باشد."
+
+msgid "Debit amount must be positive."
+msgstr "مبلغ برداشت باید مثبت باشد."
+
+msgid "Insufficient wallet balance."
+msgstr "موجودی کیف پول کافی نیست."
+
+msgid "Failed to update wallet balance."
+msgstr "به‌روزرسانی موجودی کیف پول ناموفق بود."
+
+msgid "Failed to log transaction."
+msgstr "ثبت تراکنش ناموفق بود."
+
+msgid "Please %slog in%s to access your wallet."
+msgstr "لطفاً %sوارد شوید%s تا به کیف پول خود دسترسی پیدا کنید."
+
+msgid "Please %1$s%2$slog in%3$s to %4$s."
+msgstr "لطفاً %1$s%2$sوارد شوید%3$s تا %4$s."
+
+#: Frontend: CDN
+msgid "CDN Plans"
+msgstr "پلن‌های CDN"
+
+msgid "CDN Basic"
+msgstr "CDN پایه"
+
+msgid "CDN Pro"
+msgstr "CDN حرفه‌ای"
+
+msgid "CDN Enterprise"
+msgstr "CDN سازمانی"
+
+msgid "Bandwidth"
+msgstr "پهنای باند"
+
+msgid "order CDN services"
+msgstr "سفارش خدمات CDN"
+
+msgid "Invalid CDN plan selected."
+msgstr "پلن CDN انتخاب شده نامعتبر است."
+
+#: Frontend: Object Storage
+msgid "Object Storage Plans"
+msgstr "پلن‌های فضای ابری"
+
+msgid "Object Storage"
+msgstr "فضای ابری"
+
+msgid "Storage"
+msgstr "فضا"
+
+msgid "order object storage"
+msgstr "سفارش فضای ابری"
+
+msgid "Invalid storage plan."
+msgstr "پلن فضا نامعتبر است."
+
+#: Frontend: Agent Chat
+msgid "Agent Chat"
+msgstr "چت پشتیبانی"
+
+msgid "Smart Support"
+msgstr "پشتیبانی هوشمند"
+
+msgid "Chat with the Arvan AI assistant for support and guidance."
+msgstr "با دستیار هوش مصنوعی آروان چت کنید."
+
+msgid "Type your message..."
+msgstr "پیام خود را تایپ کنید..."
+
+msgid "Send"
+msgstr "ارسال"
+
+msgid "Welcome! How can I help you?"
+msgstr "خوش آمدید! چطور می‌توانم کمکتان کنم?"
+
+msgid "Thinking..."
+msgstr "در حال پردازش..."
+
+msgid "Please log in to use the chat."
+msgstr "لطفاً برای استفاده از چت وارد شوید."
+
+#: Frontend: Orders
+msgid "Security check failed."
+msgstr "بررسی امنیت ناموفق بود."
+
+msgid "Failed to record order."
+msgstr "ثبت سفارش ناموفق بود."
+
+msgid "Service provisioned successfully! Resource ID: %s"
+msgstr "سرویس با موفقیت فعال شد! شناسه منبع: %s"
+
+msgid "Purchase: %s"
+msgstr "خرید: %s"
+
+#: Frontend: Common
+msgid "view plans"
+msgstr "مشاهده پلن‌ها"
+
+msgid "place an order"
+msgstr "ثبت سفارش"
+
+msgid "view your services"
+msgstr "مشاهده سرویس‌های شما"
+
+#: Frontend: Pagination
+msgid "Page %d of %d"
+msgstr "صفحه %d از %d"
+
+#: Frontend: Login
+msgid "Please log in to use the agent chat."
+msgstr "لطفاً برای استفاده از چت وارد شوید."
+
+msgid "You do not have permission to access this page."
+msgstr "شما اجازه دسترسی به این صفحه را ندارید."
+
+#: Admin: Settings
+msgid "Arvan Reseller Settings"
+msgstr "تنظیمات ریسلر آروان"
+
+msgid "Arvan Reseller"
+msgstr "ریسلر آروان"
+
+msgid "Settings"
+msgstr "تنظیمات"
+
+msgid "Configure API keys, billing, and branding"
+msgstr "پیکربندی کلیدهای API، صورتحساب و برندینگ"
+
+msgid "Access Token Required"
+msgstr "توکن دسترسی الزامی است"
+
+msgid "Please enter a valid Access Token to activate reseller features."
+msgstr "لطفاً یک توکن دسترسی معتبر وارد کنید تا امکانات ریسلر فعال شود."
+
+msgid "Save Changes"
+msgstr "ذخیره تغییرات"
+
+msgid "Create Demo Pages"
+msgstr "ایجاد برگه‌های نمونه"
+
+msgid "Create demo pages with shortcodes?"
+msgstr "برگه‌های نمونه با شورت‌کد ساخته شوند?"
+
+msgid "Valid"
+msgstr "معتبر"
+
+msgid "Invalid or missing"
+msgstr "نامعتبر یا موجود نیست"
+
+msgid "API key removed."
+msgstr "کلید API حذف شد."
+
+msgid "No API keys added yet."
+msgstr "هنوز کلید API اضافه نشده است."
+
+#: Admin: Wallet Logs
+msgid "Wallet Logs"
+msgstr "گزارش کیف پول‌ها"
+
+msgid "Total Balance"
+msgstr "مانده کل"
+
+msgid "Total Credits"
+msgstr "کل واریزها"
+
+msgid "Total Debits"
+msgstr "کل برداشت‌ها"
+
+msgid "Active Wallets"
+msgstr "کیف‌پول‌های فعال"
+
+msgid "All Transactions"
+msgstr "تمام تراکنش‌ها"
+
+msgid "%d total transactions"
+msgstr "%d تراکنش کل"
+
+msgid "No transactions found."
+msgstr "تراکنشی یافت نشد."
+
+#: Admin: Services Tracking
+msgid "Services Tracking"
+msgstr "ردیابی سرویس‌ها"
+
+msgid "Total Services"
+msgstr "کل سرویس‌ها"
+
+msgid "Active"
+msgstr "فعال"
+
+msgid "Suspended"
+msgstr "معلق"
+
+msgid "Terminated"
+msgstr "خاتمه یافته"
+
+msgid "Cron Job"
+msgstr "کار زمان‌بندی شده"
+
+msgid "Active — next run: %s"
+msgstr "فعال — اجرای بعدی: %s"
+
+msgid "Not scheduled"
+msgstr "زمان‌بندی نشده"
+
+msgid "All Services"
+msgstr "تمام سرویس‌ها"
+
+msgid "%d total services"
+msgstr "%d سرویس کل"
+
+msgid "No services found."
+msgstr "سرویسی یافت نشد."
+
+msgid "Last Deduction"
+msgstr "آخرین کسر"
+
+msgid "Total Usage"
+msgstr "کل مصرف"
+
+#: Admin: Users Overview
+msgid "Users Overview"
+msgstr "نمای کلی کاربران"
+
+msgid "Total Users"
+msgstr "کل کاربران"
+
+msgid "All Users"
+msgstr "تمام کاربران"
+
+msgid "%d users with wallets"
+msgstr "%d کاربر با کیف پول"
+
+msgid "No users with wallets yet."
+msgstr "هنوز کاربری با کیف پول وجود ندارد."
+
+msgid "Username"
+msgstr "نام کاربری"
+
+msgid "Balance"
+msgstr "موجودی"
+
+msgid "Services"
+msgstr "سرویس‌ها"
+
+msgid "Last Activity"
+msgstr "آخرین فعالیت"
+
+msgid "Actions"
+msgstr "عملیات"
+
+msgid "View"
+msgstr "مشاهده"
+
+#: Admin: Frontend Pages
+msgid "Frontend Pages"
+msgstr "برگه‌های فرانت‌اند"
+
+msgid "Published"
+msgstr "منتشر شده"
+
+msgid "Missing"
+msgstr "موجود نیست"
+
+msgid "Total Pages"
+msgstr "کل برگه‌ها"
+
+msgid "Frontend Pages Status"
+msgstr "وضعیت برگه‌های فرانت‌اند"
+
+msgid "These pages are displayed on the public website via shortcodes."
+msgstr "این برگه‌ها از طریق شورت‌کد در سایت عمومی نمایش داده می‌شوند."
+
+msgid "Create Missing Pages"
+msgstr "ایجاد برگه‌های مفقود"
+
+msgid "Missing demo pages are being created..."
+msgstr "برگه‌های مفقود در حال ایجاد هستند..."
+
+msgid "How it works:"
+msgstr "نحوه عملکرد:"
+
+msgid "All customer-facing pages are rendered on the frontend using WordPress shortcodes. The admin area provides reporting and settings only — no purchase forms or service management inside wp-admin."
+msgstr "تمام صفحات مشتری‌محور با استفاده از شورت‌کدهای وردپرس در فرانت‌اند رندر می‌شوند. بخش ادمین فقط گزارش‌گیری و تنظیمات ارائه می‌دهد — هیچ فرم خرید یا مدیریت سرویسی داخل wp-admin وجود ندارد."
+
+#: Admin: Create Demo Pages
+msgid "Demo Pages Creator"
+msgstr "سازنده برگه‌های نمونه"
+
+msgid "Tip:"
+msgstr "نکته:"
+
+msgid "These pages use WordPress shortcodes. Your customers can access them from your website frontend. You can edit the page content in Pages → All Pages."
+msgstr "این برگه‌ها از شورت‌کدهای وردپرس استفاده می‌کنند. مشتریان شما می‌توانند از فرانت‌اند سایت به آنها دسترسی داشته باشند. محتوای برگه‌ها را می‌توانید از برگه‌ها → همه برگه‌ها ویرایش کنید."
+
+msgid "Back to Settings"
+msgstr "بازگشت به تنظیمات"
+
+msgid "View"
+msgstr "مشاهده"
+
+msgid "Exists"
+msgstr "وجود دارد"
+
+#: Admin: Test Pages
+msgid "Test Page"
+msgstr "برگه تست"
+
+msgid "Wallet"
+msgstr "کیف پول"
+
+msgid "Products"
+msgstr "محصولات"
+
+msgid "CDN"
+msgstr "CDN"
+
+msgid "Object Storage"
+msgstr "فضای ابری"
+
+msgid "VPS Configurator"
+msgstr "پیکربندی VPS"
+
+msgid "Agent Chat"
+msgstr "چت پشتیبانی"
+
+msgid "Unknown test page."
+msgstr "برگه تست نامعلوم."
+
+msgid "Arvan Reseller:"
+msgstr "ریسلر آروان:"
+
+msgid "Please enter a valid Access Token to activate reseller features."
+msgstr "لطفاً یک توکن دسترسی معتبر وارد کنید تا امکانات ریسلر فعال شود."
+
+#: Admin: Billing
+msgid "Reseller Margin (%)"
+msgstr "حاشیه سود ریسلر (%)"
+
+msgid "Low Balance Alert Threshold"
+msgstr "آستانه هشدار موجودی کم"
+
+msgid "Please enter a valid Access Token first to enable margin settings."
+msgstr "لطفاً ابتدا یک توکن دسترسی معتبر وارد کنید تا تنظیمات حاشیه سود فعال شود."
+
+msgid "Markup applied on top of Arvan cost (0–20%). Only available when Access Token is valid."
+msgstr "سود اعمال شده روی هزینه آروان (۰ تا ۲۰٪). فقط زمانی فعال است که توکن دسترسی معتبر باشد."
+
+msgid "Alert when any user wallet balance falls below this amount."
+msgstr "هشدار زمانی که موجودی کیف پول هر کاربر کمتر از این مقدار شود."
+
+#: Admin: Branding
+msgid "Reseller Logo URL"
+msgstr "آدرس لوگوی ریسلر"
+
+msgid "Business Name"
+msgstr "نام کسب‌وکار"
+
+msgid "About Us"
+msgstr "درباره ما"
+
+msgid "Contact Information"
+msgstr "اطلاعات تماس"
+
+msgid "URL of your reseller logo. Recommended size: 200×60px."
+msgstr "آدرس لوگوی ریسلر. اندازه پیشنهادی: ۲۰۰×۶۰ پیکسل."
+
+msgid "Displayed on invoices, emails, and frontend pages."
+msgstr "در فاکتورها، ایمیل‌ها و برگه‌های فرانت‌اند نمایش داده می‌شود."
+
+msgid "Short description shown on the frontend \"About\" section."
+msgstr "توضیحات کوتاه در بخش «درباره» فرانت‌اند نمایش داده می‌شود."
+
+msgid "Contact details displayed on emails and frontend. One per line."
+msgstr "اطلاعات تماس در ایمیل‌ها و فرانت‌اند نمایش داده می‌شود. هر خط یک اطلاعات."
+
+msgid "WordPress"
+msgstr "وردپرس"
+
+#: Admin: General
+msgid "Create Demo Pages"
+msgstr "ایجاد برگه‌های نمونه"
+
+msgid "You do not have permission to access this page."
+msgstr "شما اجازه دسترسی به این صفحه را ندارید."
+
+msgid "Security check failed."
+msgstr "بررسی امنیت ناموفق بود."
+
+msgid "Page %d of %d"
+msgstr "صفحه %d از %d"
+
+#: Admin: Low Balance
+msgid "%1$d wallet is below the low-balance threshold of %2$s."
+msgstr "%1$d کیف پول زیر آستانه موجودی کم %2$s است."
+
+msgid "%1$d wallets are below the low-balance threshold of %2$s."
+msgstr "%1$d کیف پول زیر آستانه موجودی کم %2$s هستند."
+
+msgid "Low balance warning"
+msgstr "هشدار موجودی کم"
+
+msgid "Your wallet balance has dropped to %s, which is below your alert threshold."
+msgstr "موجودی کیف پول شما به %s کاهش یافته که زیر آستانه هشدار شماست."
+
+msgid "Please top up your wallet to avoid service suspension."
+msgstr "لطفاً کیف پول خود را شارژ کنید تا سرویس شما معلق نشود."
+
+msgid "Service deactivated — %s"
+msgstr "سرویس غیرفعال شد — %s"
+
+msgid "Your %1$s (Resource: %2$s) has been automatically deactivated because your wallet balance is insufficient."
+msgstr "سرویس %1$s (منبع: %2$s) به دلیل ناکافی بودن موجودی کیف پول شما به صورت خودکار غیرفعال شد."
+
+msgid "To resume service, please top up your wallet. The service will be permanently terminated after %d hours if not reactivated."
+msgstr "برای فعال‌سازی مجدد سرویس، لطفاً کیف پول خود را شارژ کنید. اگر سرویس فعال نشود، پس از %d ساعت به صورت دائمی حذف خواهد شد."
+
+msgid "Service terminated — %s"
+msgstr "سرویس حذف شد — %s"
+
+msgid "Your %1$s (Resource: %2$s) has been permanently terminated due to prolonged insufficient balance."
+msgstr "سرویس %1$s (منبع: %2$s) به دلیل ناکافی بودن طولانی مدت موجودی به صورت دائمی حذف شد."
+
+msgid "All data on this resource has been lost. If you wish to use the service again, please place a new order."
+msgstr "تمام اطلاعات این منبع از بین رفته است. اگر می‌خواهید دوباره از سرویس استفاده کنید، لطفاً سفارش جدید ثبت کنید."
+
+msgid "Thank you,\nArvan Reseller"
+msgstr "با تشکر،\nریسلر آروان"
+
+#: Frontend: CDN
+msgid "%d GB Bandwidth"
+msgstr "%d گیگابایت پهنای باند"
+
+msgid "%d GB/month"
+msgstr "%d گیگابایت/ماه"
+
+msgid "SSL Included"
+msgstr "SSL شامل"
+
+msgid "Standard Caching"
+msgstr "کش استاندارد"
+
+#: Frontend: Object Storage
+msgid "%d GB Storage"
+msgstr "%d گیگابایت فضا"
+
+msgid "S3-Compatible API"
+msgstr "API سازگار با S3"
+
+#: Frontend: VPS Configurator
+msgid "CPU"
+msgstr "پردازنده"
+
+msgid "RAM"
+msgstr "حافظه"
+
+msgid "Disk"
+msgstr "دیسک"
+
+msgid "Order Summary"
+msgstr "خلاصه سفارش"
+
+msgid "Monthly Total"
+msgstr "جمع ماهانه"
+
+msgid "Update Price"
+msgstr "به‌روزرسانی قیمت"
+
+#: Admin: Frontend Pages
+msgid "Shortcode:"
+msgstr "شورت‌کد:"
+
+#: Frontend: Demo Page Titles
+msgid "Buy Cloud Server"
+msgstr "خرید سرور ابری"
+
+msgid "Order CDN"
+msgstr "سفارش CDN"
+
+msgid "Object Storage"
+msgstr "فضای ابری"
+
+msgid "My Wallet"
+msgstr "کیف پول من"
+
+msgid "My Services"
+msgstr "سرویس‌های من"
+
+msgid "Smart Support"
+msgstr "پشتیبانی هوشمند"
+
+#: Frontend: Demo Page Content
+msgid "To buy a cloud server, choose your desired plan."
+msgstr "طرح برنامه خرید سرور ابری خود را انتخاب کنید."
+
+msgid "Use CDN to speed up your website content delivery."
+msgstr "از CDN برای تسریع ارسال محتوای سایت خود استفاده کنید."
+
+msgid "S3-compatible object storage for your data."
+msgstr "فضای ابری S3-compatible برای داده‌های شما."
+
+msgid "View your balance, top up your account and see transaction history."
+msgstr "موجودی خود را مشاهده کنید، حساب خود را شارژ کنید و تاریخچه تراکنش‌ها را ببینید."
+
+msgid "View your active services."
+msgstr "سرویس‌های فعال خود را ببینید."
+
+msgid "Chat with the Arvan AI assistant for support and guidance."
+msgstr "با دستیار هوشمند آروان چت کنید و راهنمایی بگیرید."
+
+msgid "Access Token"
+msgstr "توکن دسترسی"
+
+msgid "Access Token Validation"
+msgstr "اعتبارسنجی توکن دسترسی"
+
+msgid "Arvancloud API Keys"
+msgstr "کلیدهای API آروان‌کلود"
+
+msgid "API Keys"
+msgstr "کلیدهای API"
+
+msgid "Billing Settings"
+msgstr "تنظیمات صورتحساب"
+
+msgid "Branding & Business Info"
+msgstr "برندینگ و اطلاعات کسب‌وکار"
+
+msgid "Label"
+msgstr "برچسب"
+
+msgid "Manage multiple Arvancloud API keys. Assign a label to each key for easy identification. The first active key is used for API calls."
+msgstr "چندین کلید API آروان‌کلود را مدیریت کنید. برای شناسایی آسان به هر کلید یک برچسب بدهید. اولین کلید فعال برای فراخوانی‌های API استفاده می‌شود."
+
+msgid "Add multiple Arvancloud API keys with labels. The first key is used by default for all API calls."
+msgstr "چندین کلید API آروان‌کلود همراه با برچسب اضافه کنید. کلید اول به‌صورت پیش‌فرض برای همه فراخوانی‌های API استفاده می‌شود."
+
+msgid "Enter your authorized access token to activate reseller features. The token is verified against a secure hash file."
+msgstr "برای فعال‌سازی امکانات ریسلر، توکن دسترسی مجاز خود را وارد کنید. توکن در برابر فایل هش امن اعتبارسنجی می‌شود."
+
+msgid "Enter your authorized access token. This is validated against the secure hash file before activating reseller features."
+msgstr "توکن دسترسی مجاز خود را وارد کنید. این توکن پیش از فعال‌سازی امکانات ریسلر در برابر فایل هش امن اعتبارسنجی می‌شود."
+
+msgid "Your Business Name"
+msgstr "نام کسب‌وکار شما"
+
+msgid "Tell your customers about your reseller business..."
+msgstr "درباره کسب‌وکار ریسلر خود به مشتریان بگویید..."
+
+msgid "Phone: +98-xxx-xxxxxxx\nEmail: support@example.com\nTelegram: @example"
+msgstr "تلفن: +98-xxx-xxxxxxx\nایمیل: support@example.com\nتلگرام: @example"
+
+msgid "Create missing demo pages?"
+msgstr "برگه‌های نمونه مفقود ایجاد شوند؟"
+
+msgid "Edit"
+msgstr "ویرایش"
+
+msgid "Page"
+msgstr "صفحه"
+
+msgid "Shortcode"
+msgstr "شورت‌کد"
+
+msgid "User ID"
+msgstr "شناسه کاربر"
+
+msgid "Arvan Smart Assistant"
+msgstr "دستیار هوشمند آروان"
+
+msgid "Agent API is not configured. Please set the endpoint and key under Settings > Arvan Reseller."
+msgstr "API ایجنت پیکربندی نشده است. لطفاً endpoint و کلید را در تنظیمات > ریسلر آروان تعیین کنید."
+
+msgid "Amount must be a positive number."
+msgstr "مبلغ باید عددی مثبت باشد."
+
+msgid "Authentication required. Please log in."
+msgstr "احراز هویت لازم است. لطفاً وارد شوید."
+
+msgid "Arvancloud API key is not configured. Please set it under Settings > Arvan Reseller."
+msgstr "کلید API آروان‌کلود پیکربندی نشده است. لطفاً آن را در تنظیمات > ریسلر آروان تعیین کنید."
+
+msgid "Arvancloud did not return a resource ID."
+msgstr "آروان‌کلود شناسه منبعی برنگرداند."
+
+msgid "Connection error."
+msgstr "خطای اتصال."
+
+msgid "Error processing server response."
+msgstr "خطا در پردازش پاسخ سرور."
+
+msgid "Failed to insert usage log."
+msgstr "ثبت گزارش مصرف ناموفق بود."
+
+msgid "Failed to save service record."
+msgstr "ذخیره رکورد سرویس ناموفق بود."
+
+msgid "Hi %s,\n\n"
+msgstr "سلام %s،\n\n"
+
+msgid "I reached the maximum number of tool-call iterations. Please try a simpler request."
+msgstr "به حداکثر تعداد تکرار فراخوانی ابزار رسیدم. لطفاً درخواست ساده‌تری بدهید."
+
+msgid "Insufficient balance."
+msgstr "موجودی کافی نیست."
+
+msgid "Invalid domain provided."
+msgstr "دامنه ارائه‌شده نامعتبر است."
+
+msgid "Invalid domain: %s"
+msgstr "دامنه نامعتبر: %s"
+
+msgid "Invalid VPS configuration."
+msgstr "پیکربندی VPS نامعتبر است."
+
+msgid "Invalid CDN plan."
+msgstr "پلن CDN نامعتبر است."
+
+msgid "Invalid storage plan selected."
+msgstr "پلن فضای ابری انتخاب‌شده نامعتبر است."
+
+msgid "LLM API error (HTTP %d)."
+msgstr "خطای API مدل زبانی (HTTP %d)."
+
+msgid "LLM returned an empty response."
+msgstr "مدل زبانی پاسخ خالی برگرداند."
+
+msgid "LLM returned invalid JSON."
+msgstr "مدل زبانی JSON نامعتبر برگرداند."
+
+msgid "Low Balance"
+msgstr "موجودی کم"
+
+msgid "Max iterations (%d) reached."
+msgstr "حداکثر تکرار (%d) رسیده است."
+
+msgid "Message cannot be empty."
+msgstr "پیام نمی‌تواند خالی باشد."
+
+msgid "Please %slog in%s to use the smart chat."
+msgstr "لطفاً %sوارد شوید%s تا از چت هوشمند استفاده کنید."
+
+msgid "Refund: %s (API failure)"
+msgstr "بازپرداخت: %s (خطای API)"
+
+msgid "Refund: %s (DB error)"
+msgstr "بازپرداخت: %s (خطای پایگاه داده)"
+
+msgid "Refund: %s (no resource_id)"
+msgstr "بازپرداخت: %s (بدون شناسه منبع)"
+
+msgid "Unknown error."
+msgstr "خطای نامشخص."
+
+msgid "Unknown product type: %s"
+msgstr "نوع محصول نامشخص: %s"
+
+msgid "Unknown tool: %s"
+msgstr "ابزار نامشخص: %s"
+
+msgid "Usage: %1$s (%2$s)"
+msgstr "مصرف: %1$s (%2$s)"
+
+msgid "VPS provisioned! Resource ID: %s"
+msgstr "سرویس VPS فعال شد! شناسه منبع: %s"
+
+msgid "CDN service provisioned! Resource ID: %s"
+msgstr "سرویس CDN فعال شد! شناسه منبع: %s"
+
+msgid "Object storage provisioned! Resource ID: %s"
+msgstr "فضای ابری فعال شد! شناسه منبع: %s"
+
+msgid "Your balance is below the threshold of %s."
+msgstr "موجودی شما زیر آستانه %s است."
+
+msgid "Your wallet balance has dropped to %1$s, which is below your alert threshold of %2$s."
+msgstr "موجودی کیف پول شما به %1$s کاهش یافته که زیر آستانه هشدار %2$s است."
+
+msgid "[Arvan Reseller] Low balance warning — %.2f remaining"
+msgstr "[ریسلر آروان] هشدار موجودی کم — %.2f باقی‌مانده"
+
+msgid "[Arvan Reseller] Service deactivated — %s"
+msgstr "[ریسلر آروان] سرویس غیرفعال شد — %s"
+
+msgid "[Arvan Reseller] Service terminated — %s"
+msgstr "[ریسلر آروان] سرویس حذف شد — %s"
+
+msgid "CDN plan not found."
+msgstr "پلن CDN یافت نشد."
+
+msgid "Cloud Server plan not found."
+msgstr "پلن سرور ابری یافت نشد."
+
+msgid "Object Storage plan not found."
+msgstr "پلن فضای ابری یافت نشد."
+
+msgid "configure a VPS"
+msgstr "پیکربندی VPS"
+
+msgid "2 vCPU, 2 GB RAM, 40 GB SSD — ideal for small apps."
+msgstr "۲ هسته پردازشی، ۲ گیگابایت رم، ۴۰ گیگابایت SSD — مناسب برنامه‌های کوچک."
+
+msgid "4 vCPU, 4 GB RAM, 80 GB SSD — mid-range workloads."
+msgstr "۴ هسته پردازشی، ۴ گیگابایت رم، ۸۰ گیگابایت SSD — بارهای کاری متوسط."
+
+msgid "8 vCPU, 8 GB RAM, 160 GB SSD — production workloads."
+msgstr "۸ هسته پردازشی، ۸ گیگابایت رم، ۱۶۰ گیگابایت SSD — بارهای کاری تولید."
+
+msgid "100 GB bandwidth, standard caching, SSL included."
+msgstr "۱۰۰ گیگابایت پهنای باند، کش استاندارد، شامل SSL."
+
+msgid "500 GB bandwidth, advanced caching, WAF, DDoS protection."
+msgstr "۵۰۰ گیگابایت پهنای باند، کش پیشرفته، WAF، محافظت در برابر DDoS."
+
+msgid "2 TB bandwidth, dedicated support, custom rules, SLA 99.99%."
+msgstr "۲ ترابایت پهنای باند، پشتیبانی اختصاصی، قوانین سفارشی، SLA 99.99%."
+
+msgid "50 GB storage, 1 GB egress/month, S3-compatible API."
+msgstr "۵۰ گیگابایت فضا، ۱ گیگابایت ترافیک خروجی/ماه، API سازگار با S3."
+
+msgid "200 GB storage, 5 GB egress/month, versioning enabled."
+msgstr "۲۰۰ گیگابایت فضا، ۵ گیگابایت ترافیک خروجی/ماه، نسخه‌بندی فعال."
+
+msgid "1 TB storage, 20 GB egress/month, cross-region replication."
+msgstr "۱ ترابایت فضا، ۲۰ گیگابایت ترافیک خروجی/ماه، تکثیر بین‌منطقه‌ای."
+
+msgid "5 TB storage, 100 GB egress/month, lifecycle policies."
+msgstr "۵ ترابایت فضا، ۱۰۰ گیگابایت ترافیک خروجی/ماه، سیاست‌های چرخه حیات."
+
+msgid "\"domain\" parameter is required."
+msgstr "پارامتر «دامنه» الزامی است."
+
+msgid "Both \"domain\" and \"product_type\" are required."
+msgstr "هر دو پارامتر «دامنه» و «نوع محصول» الزامی است."
+
+msgid "Simulated top-up payment"
+msgstr "پرداخت شارژ شبیه‌سازی‌شده"
+
+msgid "vServer S"
+msgstr "سرور مجازی S"
+
+msgid "vServer M"
+msgstr "سرور مجازی M"
+
+msgid "vServer L"
+msgstr "سرور مجازی L"
+
+msgid "Object Storage S"
+msgstr "فضای ابری S"
+
+msgid "Object Storage M"
+msgstr "فضای ابری M"
+
+msgid "Object Storage L"
+msgstr "فضای ابری L"
+
+msgid "Object Storage XL"
+msgstr "فضای ابری XL"
+
+msgid "1 vCPU"
+msgstr "۱ vCPU"
+
+msgid "2 vCPU"
+msgstr "۲ vCPU"
+
+msgid "4 vCPU"
+msgstr "۴ vCPU"
+
+msgid "8 vCPU"
+msgstr "۸ vCPU"
+
+msgid "16 vCPU"
+msgstr "۱۶ vCPU"
+
+msgid "1 GB"
+msgstr "۱ گیگابایت"
+
+msgid "2 GB"
+msgstr "۲ گیگابایت"
+
+msgid "4 GB"
+msgstr "۴ گیگابایت"
+
+msgid "8 GB"
+msgstr "۸ گیگابایت"
+
+msgid "16 GB"
+msgstr "۱۶ گیگابایت"
+
+msgid "32 GB"
+msgstr "۳۲ گیگابایت"
+
+msgid "20 GB SSD"
+msgstr "۲۰ گیگابایت SSD"
+
+msgid "40 GB SSD"
+msgstr "۴۰ گیگابایت SSD"
+
+msgid "80 GB SSD"
+msgstr "۸۰ گیگابایت SSD"
+
+msgid "160 GB SSD"
+msgstr "۱۶۰ گیگابایت SSD"
+
+msgid "320 GB SSD"
+msgstr "۳۲۰ گیگابایت SSD"
+
+msgid "Hello! 👋 I'm the Arvan Smart Assistant. I can help you manage your services and wallet. How can I help you?"
+msgstr "سلام! 👋 من دستیار هوشمند آروان هستم. می‌توانم در مدیریت سرویس‌ها و کیف پول شما کمک کنم. چطور می‌توانم کمکتان کنم؟"
+
+msgid "Contact"
+msgstr "تماس"
+
+msgid "About us"
+msgstr "درباره ما"
+
+msgid "Your Domain"
+msgstr "دامنه شما"
+
+msgid "The domain you want to accelerate with CDN."
+msgstr "دامنه‌ای که می‌خواهید با CDN شتاب دهید."
+
+msgid "Bucket Name"
+msgstr "نام باکت"
+
+msgid "Lowercase letters, numbers and dashes (S3 naming rules)."
+msgstr "حروف کوچک، اعداد و خط تیره (قوانین نام‌گذاری S3)."
+
+msgid "Please enter a valid domain name (e.g. cdn.example.com)."
+msgstr "لطفاً یک نام دامنه معتبر وارد کنید (مثلاً cdn.example.com)."
+
+msgid "Please enter a valid bucket name (lowercase letters, numbers and dashes)."
+msgstr "لطفاً یک نام باکت معتبر وارد کنید (حروف کوچک، اعداد و خط تیره)."
+
+msgid "Bucket name is required."
+msgstr "نام باکت الزامی است."
+
+msgid "Settlements"
+msgstr "تسویه‌حساب‌ها"
+
+msgid "Total Settled"
+msgstr "مجموع تسویه‌شده"
+
+msgid "Settlement Periods"
+msgstr "دوره‌های تسویه"
+
+msgid "Last Settlement"
+msgstr "آخرین تسویه"
+
+msgid "Settlement History"
+msgstr "تاریخچه تسویه‌حساب"
+
+msgid "Aggregated usage settled to the Arvan account each period."
+msgstr "مصرف تجمیعی که هر دوره به حساب آروان تسویه می‌شود."
+
+msgid "No settlements recorded yet. The daily settlement cron will create the first entry."
+msgstr "هنوز تسویه‌ای ثبت نشده است. کرون تسویه روزانه اولین ورودی را ایجاد خواهد کرد."
+
+msgid "Period"
+msgstr "دوره"
+
+msgid "Recorded At"
+msgstr "زمان ثبت"
+
+msgid "[Arvan Reseller] Daily settlement — %s"
+msgstr "[ریسلر آروان] تسویه روزانه — %s"
+
+msgid "Settled %1$s for %2$d service(s) between %3$s and %4$s."
+msgstr "مبلغ %1$s برای %2$d سرویس بین %3$s و %4$s تسویه شد."
+
+msgid "Store Navigation"
+msgstr "منوی فروشگاه"
+
+msgid "Quick Links"
+msgstr "دسترسی سریع"
+
+msgid "Store Color Theme"
+msgstr "تم رنگی فروشگاه"
+
+msgid "Choose the color theme for your storefront. The theme changes the primary color of cards, buttons and prices across all store pages."
+msgstr "تم رنگی فروشگاه خود را انتخاب کنید. این تم رنگ اصلی کارت‌ها، دکمه‌ها و قیمت‌ها را در تمام صفحات فروشگاه تغییر می‌دهد."
+
+msgid "Blue (Default)"
+msgstr "آبی (پیش‌فرض)"
+
+msgid "Violet"
+msgstr "بنفش"
+
+#: Admin: Agent API
+msgid "Agent API (Smart Support)"
+msgstr "API ایجنت (پشتیبانی هوشمند)"
+
+msgid "Agent Endpoint URL"
+msgstr "آدرس Endpoint ایجنت"
+
+msgid "Agent API Key"
+msgstr "کلید API ایجنت"
+
+msgid "Agent Model"
+msgstr "مدل ایجنت"
+
+msgid "Configure the LLM endpoint used by the Arvan Smart Assistant (agent chat)."
+msgstr "Endpoint مدل زبانی مورد استفاده دستیار هوشمند آروان (چت ایجنت) را پیکربندی کنید."
+
+msgid "OpenAI-compatible chat completions endpoint used by the agent (OpenAI, Gemini, or any compatible gateway)."
+msgstr "Endpoint سازگار با chat completions که ایجنت استفاده می‌کند (OpenAI، Gemini یا هر دروازه سازگار)."
+
+msgid "Leave blank to keep the current key. Stored encrypted when ARP_ENCRYPTION_KEY is defined."
+msgstr "برای حفظ کلید فعلی خالی بگذارید. در صورت تعریف ARP_ENCRYPTION_KEY به‌صورت رمزنگاری‌شده ذخیره می‌شود."
+
+msgid "Key set"
+msgstr "کلید تنظیم شده"
+
+msgid "Not set"
+msgstr "تنظیم نشده"
+
+msgid "Enter a new API key..."
+msgstr "کلید API جدید را وارد کنید..."
+
+msgid "Model identifier sent to the agent endpoint (e.g. gpt-4o, gpt-4o-mini, gemini-2.0-flash)."
+msgstr "شناسه مدل ارسالی به endpoint ایجنت (مثلاً gpt-4o، gpt-4o-mini، gemini-2.0-flash)."
+
+#: Frontend: Agent Chat
+msgid "New Chat"
+msgstr "گفتگوی جدید"
+
+msgid "Start a new conversation. The current chat history will be cleared."
+msgstr "گفتگوی جدیدی شروع شود؟ تاریخچه چت فعلی پاک می‌شود."
+
+msgid "Start a new conversation? The current chat history will be cleared."
+msgstr "گفتگوی جدیدی شروع شود؟ تاریخچه چت فعلی پاک می‌شود."
+
+#: Admin: Agent API (charge guards)
+msgid "Allow Agent Wallet Top-up"
+msgstr "اجازه شارژ کیف پول توسط ایجنت"
+
+msgid "Max Top-up Amount per Request"
+msgstr "حداکثر مبلغ شارژ در هر درخواست"
+
+msgid "Let the smart assistant credit user wallets (mock top-ups)."
+msgstr "به دستیار هوشمند اجازه دهد کیف پول کاربران را شارژ کند (شارژ شبیه‌سازی‌شده)."
+
+msgid "Recommended: OFF in production. When disabled, the agent refuses any wallet top-up request."
+msgstr "توصیه: در محیط تولید غیرفعال باشد. در صورت غیرفعال بودن، ایجنت هر درخواست شارژ را رد می‌کند."
+
+msgid "units"
+msgstr "واحد"
+
+msgid "Maximum amount a single top-up request may credit. 0 means unlimited."
+msgstr "حداکثر مبلغی که یک درخواست شارژ می‌تواند واریز کند. ۰ یعنی نامحدود."
+
+msgid "Wallet top-ups through the assistant are disabled by the administrator."
+msgstr "شارژ کیف پول از طریق دستیار هوشمند توسط مدیر غیرفعال شده است."
+
+msgid "Amount exceeds the allowed maximum of %1$s units per request."
+msgstr "مبلغ از حداکثر مجاز %1$s واحد در هر درخواست بیشتر است."
+
+msgid "Confirmation required: ask the user to explicitly confirm charging %1$s units, then call wallet_charge_mock again with confirmed=true and the same amount."
+msgstr "تأیید لازم است: از کاربر بخواهید صراحتاً شارژ %1$s واحد را تأیید کند، سپس دوباره wallet_charge_mock را با confirmed=true و همان مبلغ فراخوانی کنید."
+
+msgid "%d GB"
+msgstr "%d گیگابایت"
+
+msgid "Base Price"
+msgstr "قیمت پایه"
+
+msgid "Select"
+msgstr "انتخاب"
+
+msgid "Your VPS has been ordered successfully!"
+msgstr "سرور ابری شما با موفقیت سفارش داده شد!"
+
+msgid "Configuration"
+msgstr "پیکربندی"
+
+msgid "Amount charged"
+msgstr "مبلغ کسرشده"
+
+msgid "New balance"
+msgstr "موجودی جدید"
+
+msgid "View My Services"
+msgstr "مشاهده سرویس‌های من"
+
+msgid "Reseller Margin (%s%%)"
+msgstr "حاشیه سود فروشنده (%s٪)"
+
+msgid "Cancel this service? This cannot be undone."
+msgstr "این سرویس لغو شود؟ این عمل قابل بازگشت نیست."
+
+msgid "Service not found."
+msgstr "سرویس یافت نشد."
+
+msgid "This service has already been cancelled."
+msgstr "این سرویس قبلاً لغو شده است."
+
+msgid "Service cancelled locally, but the provider reported: %s"
+msgstr "سرویس به‌صورت محلی لغو شد، اما سرویس‌دهنده گزارش داد: %s"
+
+msgid "Service cancelled successfully."
+msgstr "سرویس با موفقیت لغو شد."
+
+msgid "%s refunded for unused time."
+msgstr "%s بابت زمان استفاده‌نشده بازگردانده شد."
+
+msgid "Refund: %s (service cancelled)"
+msgstr "بازپرداخت: %s (لغو سرویس)"
+
+msgid "Cancel Service"
+msgstr "لغو سرویس"
+
+msgid "This service will be terminated and any unused time refunded to your wallet. This cannot be undone."
+msgstr "این سرویس لغو می‌شود و زمان استفاده‌نشده به کیف پول شما بازگردانده می‌شود. این عمل قابل بازگشت نیست."
+
+msgid "Resource"
+msgstr "منبع"
+
+msgid "Confirm Cancel"
+msgstr "تأیید لغو"
+
+msgid "Close"
+msgstr "بستن"
+
+msgid "Add API Key"
+msgstr "افزودن کلید API"
+
+msgid "No API keys added yet. Use the button below to add your first Arvancloud key."
+msgstr "هنوز کلید API اضافه نشده است. با دکمه زیر اولین کلید آروان‌کلود خود را اضافه کنید."
+
+msgid "Credentials"
+msgstr "مشخصات و کلیدها"
+
+msgid "Smart Support Agent"
+msgstr "ایجنت پشتیبانی هوشمند"
+
+msgid "Billing"
+msgstr "صورتحساب"
+
+msgid "Branding"
+msgstr "برندینگ"
+
+msgid "Show or hide the conversation history."
+msgstr "نمایش یا مخفی‌کردن تاریخچه گفتگو."
+
+msgid "Floating Chat Icon"
+msgstr "آیکون چت شناور"
+
+msgid "Show the floating smart-support chat icon on all plugin pages (except the chat page itself)."
+msgstr "نمایش آیکون شناور چت پشتیبانی هوشمند در تمام صفحات افزونه (به‌جز خود صفحه چت)."
+
+msgid "The icon opens the smart assistant chat in the bottom-right corner so users can chat from any store page."
+msgstr "با کلیک روی این آیکون، چت دستیار هوشمند در گوشه پایین-راست باز می‌شود تا کاربران از هر صفحه فروشگاه بتوانند گفتگو کنند."
+
+msgid "Open smart support chat"
+msgstr "باز کردن چت پشتیبانی هوشمند"
+
+msgid "Floating Chat Icon Position"
+msgstr "موقعیت آیکون چت شناور"
+
+msgid "Bottom right"
+msgstr "پایین-راست"
+
+msgid "Bottom left"
+msgstr "پایین-چپ"
+
+msgid "Which corner of the screen the floating chat icon (and its popup) sits in."
+msgstr "آیکون چت شناور (و پنجره آن) در کدام گوشه صفحه قرار گیرد."
+
+msgid "Floating Chat Icon Color"
+msgstr "رنگ آیکون چت شناور"
+
+msgid "Background color of the floating chat icon."
+msgstr "رنگ پس‌زمینه آیکون چت شناور."
+
+msgid "Floating Chat Icon Size"
+msgstr "اندازه آیکون چت شناور"
+
+msgid "Diameter of the round launcher button (36–96 px)."
+msgstr "قطر دکمه گرد آیکون (۳۶ تا ۹۶ پیکسل)."
+
+msgid "Floating Chat Icon Avatar"
+msgstr "آواتار آیکون چت شناور"
+
+msgid "Emoji, short text, or an image URL shown on the icon. Empty or 🤖 falls back to the built-in SVG chat icon (always shown) — or pick any other preset from the dropdown suggestions."
+msgstr "ایموجی، متن کوتاه یا آدرس تصویر نمایش‌داده‌شده روی آیکن. مقدار خالی یا 🤖 از آیکن چت SVG پیش‌فرض استفاده می‌کند (همیشه نمایش داده می‌شود) — یا از پیشنهادهای فهرست، آیکن دیگری انتخاب کنید."
+
+msgid "Login to chat"
+msgstr "ورود برای چت"
+
+msgid "Hello! 👋 Please log in to chat with the smart support assistant."
+msgstr "سلام! 👋 برای گفتگو با دستیار پشتیبانی هوشمند ابتدا وارد شوید."
+
+msgid "Icon color"
+msgstr "رنگ آیکون"
+
+msgid "Sound alerts"
+msgstr "اعلان صوتی"
+
+msgid "Reset position and color"
+msgstr "بازنشانی موقعیت و رنگ"
+
+msgid "New reply"
+msgstr "پاسخ جدید"
+
+msgid "Pending"
+msgstr "در انتظار"
+
+msgid "The service is temporarily unavailable. Please try again later."
+msgstr "سرویس در حال حاضر در دسترس نیست. لطفاً بعداً تلاش کنید."
+
+msgid "The smart assistant is temporarily unavailable. Please try again later."
+msgstr "دستیار هوشمند در حال حاضر در دسترس نیست. لطفاً بعداً تلاش کنید."
+
+msgid "Usage"
+msgstr "مصرف"
+
+msgid "Usage log"
+msgstr "ریزمصرف"
+
+msgid "Time"
+msgstr "زمان"
+
+msgid "Deducted"
+msgstr "مبلغ کسرشده"
+
+msgid "Hourly rate"
+msgstr "نرخ ساعتی"
+
+msgid "Monthly price"
+msgstr "هزینه ماهانه"
+
+msgid "Total: %1$s · %2$d record(s)"
+msgstr "مجموع: %1$s · %2$d رکورد"
+
+msgid "No usage records yet — the hourly billing cron will record consumption here."
+msgstr "هنوز رکورد مصرفی ثبت نشده — کرون محاسبهٔ ساعتی مصرف، مصرف را اینجا ثبت می‌کند."
+
+msgid "Chat icon (SVG)"
+msgstr "آیکن چت (SVG)"
+
+msgid "Chat bubble"
+msgstr "حباب چت"
+
+msgid "Thought bubble"
+msgstr "حباب فکر"
+
+msgid "Headset"
+msgstr "هدفون"
+
+msgid "Envelope"
+msgstr "نامه"
+
+msgid "Life buoy"
+msgstr "حلقهٔ نجات"
+
+msgid "Wave"
+msgstr "دست تکان دادن"
+
+msgid "Handshake"
+msgstr "دست دادن"
+
+msgid "System notifications"
+msgstr "اعلان سیستمی"
+
+msgid "You have a new reply from the smart support assistant."
+msgstr "پاسخ جدیدی از دستیار پشتیبانی هوشمند دریافت کردید."
+
+msgid "Demo: %d usage records inserted across your services."
+msgstr "دمو: %d رکورد مصرف برای سرویسهای شما ثبت شد."
+
+msgid "Simulate Usage (Demo)"
+msgstr "شبیهسازی مصرف (دمو)"
+
+msgid "No usage records yet — use the “Simulate Usage (Demo)” button to backfill hourly history."
+msgstr "هنوز رکورد مصرفی ثبت نشده — با دکمهٔ «شبیهسازی مصرف (دمو)» تاریخچهٔ ساعتی بسازید."
+
+msgid "Smile"
+msgstr "خندان"
+
+msgid "Light bulb"
+msgstr "لامپ"
+
+msgid "Icon preview"
+msgstr "پیشنمایش آیکن"
+
+msgid "Click a preset above, or type any emoji, short text, or image URL. Empty uses the built-in 💬 icon (always shown)."
+msgstr "روی یکی از آیکنهای بالا کلیک کنید یا هر ایموجی، متن کوتاه یا URL تصویر تایپ کنید. اگر خالی باشد، آیکن 💬 داخلی نمایش داده میشود (همیشه)."
+
+msgid "Chat bubble (default)"
+msgstr "حباب چت (پیشفرض)"
+
+msgid "Robot"
+msgstr "ربات"
+
+msgid "All types"
+msgstr "همهٔ انواع"
+
+msgid "All directions"
+msgstr "همهٔ جهتها"
+
+msgid "Credits"
+msgstr "اعتبارها"
+
+msgid "Debits"
+msgstr "کسرها"
+
+msgid "Apply"
+msgstr "اعمال"
+
+msgid "Export CSV"
+msgstr "خروجی CSV"
+
+msgid "The accounting cron ran manually — check the statuses below."
+msgstr "کرون محاسبه بهصورت دستی اجرا شد — وضعیتها را در زیر ببینید."
+
+msgid "Demo scenario complete: %1$d usage records backfilled, %2$d wallet(s) drained, %3$d service(s) suspended or terminated."
+msgstr "سناریوی دمو کامل شد: %1$d رکورد مصرف بازسازی شد، %2$d کیف پول خالی شد، %3$d سرویس تعلیق یا خاتمه یافت."
+
+msgid "Run Cron Now"
+msgstr "اجرای کرون"
+
+msgid "Demo Scenario: 30 days + suspend/terminate"
+msgstr "سناریوی دمو: ۳۰ روز مصرف + تعلیق/حذف"
+
+msgid "This will backfill 30 days of usage, drain wallets to 0 and run the cron (suspend/terminate). Continue?"
+msgstr "این کار ۳۰ روز مصرف را بازسازی، کیف پولها را صفر و کرون را اجرا میکند (تعلیق/حذف). ادامه میدهید؟"
+
+msgid "Run Settlement Now"
+msgstr "اجرای تسویهحساب"
+
+msgid "The daily settlement ran manually — see the Settlements page for the new record."
+msgstr "تسویهحساب روزانه بهصورت دستی اجرا شد — رکورد جدید را در صفحهٔ «تسویهحسابها» ببینید."
+
+msgid "Daily consumption (last 30 days)"
+msgstr "مصرف روزانه (۳۰ روز گذشته)"
+
+msgid "Prev"
+msgstr "قبلی"
+
+msgid "Next"
+msgstr "بعدی"
+
+msgid "Reseller Report"
+msgstr "گزارش ریسلر"
+
+msgid "Revenue (12 months)"
+msgstr "درآمد (۱۲ ماه)"
+
+msgid "Reseller Share"
+msgstr "سهم ریسلر"
+
+msgid "Margin"
+msgstr "حاشیه سود"
+
+msgid "Usage Records"
+msgstr "رکوردهای مصرف"
+
+msgid "Monthly Revenue"
+msgstr "درآمد ماهانه"
+
+msgid "Billed consumption per month (last 12 months)"
+msgstr "مصرف صورتحسابشده بهتفکیک ماه (۱۲ ماه گذشته)"
+
+msgid "No usage records yet — run the demo scenario or wait for the billing cron."
+msgstr "هنوز رکورد مصرفی ثبت نشده — سناریوی دمو را اجرا کنید یا منتظر کرون صورتحساب بمانید."
+
+msgid "Month"
+msgstr "ماه"
+
+msgid "Revenue"
+msgstr "درآمد"

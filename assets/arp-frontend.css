@@ -1,0 +1,1566 @@
+/**
+ * Arvan Reseller Plugin — Frontend CSS
+ *
+ * Based on Sorkhab Design System (https://sorkhab.arvancloud.ir)
+ * ──────────────────────────────────────────────────────────────
+ * Design Tokens:
+ *   Primary:  #0066ff  (CTA buttons, links, accents)
+ *   Dark:     #1c2836  (headers, text headings)
+ *   Success:  #22c55e  (active states, credit)
+ *   Danger:   #ef4444  (errors, warnings)
+ *   Warning:  #f59e0b  (alerts)
+ *   BG:       #f4f6f8  (section backgrounds)
+ *   Card BG:  #ffffff
+ *   Border:   #e5e7eb
+ *   Text:     #212529  (body), #6c757d (secondary), #1c2836 (headings)
+ *
+ * Typography: Vazirmatn → Dana → system-ui → sans-serif
+ * Border Radius: 8px (standard), 12px (cards)
+ * Spacing: 8px pattern (8, 16, 24, 32, 48)
+ *
+ * Scope: All styles isolated under `.arp-sorkhab-container`.
+ *        Utility classes (`.arp .flex` etc.) for backward compat
+ *        do not affect theme content.
+ * ════════════════════════════════════════════════════════════════ */
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 1. SORKHAB DESIGN TOKENS
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-sorkhab-container,
+.arp-card-wrap,
+.arp-wrap,
+.arp,
+.arp-chat-wrap {
+
+    /* ── Sorkhab Colors ──────────────────────────────── */
+    --arp-primary-50:  #e8f2ff;
+    --arp-primary-100: #d1e6ff;
+    --arp-primary-200: #a3ccff;
+    --arp-primary-300: #66a3ff;
+    --arp-primary-400: #3380ff;
+    --arp-primary-500: #0066ff;
+    --arp-primary-600: #0052cc;
+    --arp-primary-700: #003d99;
+    --arp-primary-800: #002966;
+    --arp-primary-900: #001433;
+
+    --arp-dark-50:  #f0f2f5;
+    --arp-dark-100: #d9dde3;
+    --arp-dark-200: #b3bbc7;
+    --arp-dark-300: #8d99ab;
+    --arp-dark-400: #66778f;
+    --arp-dark-500: #405573;
+    --arp-dark-600: #2d3e54;
+    --arp-dark-700: #243447;
+    --arp-dark-800: #1c2836;
+    --arp-dark-900: #0f1620;
+
+    --arp-success-50:  #f0fdf4;
+    --arp-success-100: #dcfce7;
+    --arp-success-200: #bbf7d0;
+    --arp-success-500: #22c55e;
+    --arp-success-600: #16a34a;
+    --arp-success-700: #15803d;
+    --arp-success-800: #166534;
+
+    --arp-danger-50:  #fef2f2;
+    --arp-danger-100: #fee2e2;
+    --arp-danger-200: #fecaca;
+    --arp-danger-500: #ef4444;
+    --arp-danger-600: #dc2626;
+    --arp-danger-700: #b91c1c;
+    --arp-danger-800: #991b1b;
+
+    --arp-warning-50:  #fffbeb;
+    --arp-warning-100: #fef3c7;
+    --arp-warning-200: #fde68a;
+    --arp-warning-500: #f59e0b;
+    --arp-warning-600: #d97706;
+    --arp-warning-700: #b45309;
+    --arp-warning-800: #92400e;
+
+    --arp-text:       #212529;
+    --arp-text-muted: #6c757d;
+    --arp-text-heading: #1c2836;
+    --arp-border:     #e5e7eb;
+    --arp-bg:         #f4f6f8;
+    --arp-card-bg:    #ffffff;
+    --arp-radius:     8px;
+    --arp-radius-card: 12px;
+    --arp-font:       'Vazirmatn', 'Dana', system-ui, -apple-system, sans-serif;
+
+    --arp-shadow:         0 2px 8px rgba(0, 0, 0, 0.06);
+    --arp-shadow-hover:   0 8px 24px rgba(0, 102, 255, 0.12);
+    --arp-shadow-btn:     0 4px 12px rgba(0, 102, 255, 0.3);
+    --arp-shadow-glow:    0 0 0 3px rgba(0, 102, 255, 0.15);
+    --arp-shadow-lg:      0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 2. SORKHAB CONTAINER — Main isolated root
+ *    max-width: 1200px | margin: auto | direction: rtl
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-sorkhab-container,
+.arp-card-wrap,
+.arp-wrap,
+.arp {
+    max-width: 1200px !important;
+    width: 100% !important;
+    margin: 20px auto !important;
+    direction: rtl !important;
+    box-sizing: border-box !important;
+    padding: 0 !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 3. ISOLATED RESET — neutralize WordPress theme interference
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-sorkhab-container,
+.arp-card-wrap,
+.arp-wrap,
+.arp {
+    font-family: var(--arp-font) !important;
+    font-size: 14px !important;
+    line-height: 1.6 !important;
+    color: var(--arp-text) !important;
+    text-align: right !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.arp-sorkhab-container *,
+.arp-card-wrap *,
+.arp-wrap *,
+.arp * {
+    box-sizing: border-box !important;
+    max-width: 100%;
+}
+
+.arp-sorkhab-container h1, .arp-sorkhab-container h2, .arp-sorkhab-container h3,
+.arp-sorkhab-container h4, .arp-sorkhab-container h5, .arp-sorkhab-container h6,
+.arp h1, .arp h2, .arp h3, .arp h4, .arp h5, .arp h6,
+.arp-wrap h1, .arp-wrap h2, .arp-wrap h3, .arp-wrap h4, .arp-wrap h5, .arp-wrap h6,
+.arp-card-wrap h1, .arp-card-wrap h2, .arp-card-wrap h3,
+.arp-card-wrap h4, .arp-card-wrap h5, .arp-card-wrap h6 {
+    margin: 0 0 0.5rem !important;
+    padding: 0 !important;
+    line-height: 1.4 !important;
+    color: var(--arp-text-heading) !important;
+    text-align: right !important;
+    font-family: var(--arp-font) !important;
+}
+
+.arp-sorkhab-container p, .arp p, .arp-wrap p, .arp-card-wrap p {
+    margin: 0 0 0.75rem !important;
+    padding: 0 !important;
+}
+
+.arp-sorkhab-container ul, .arp-sorkhab-container ol,
+.arp ul, .arp ol, .arp-wrap ul, .arp-wrap ol,
+.arp-card-wrap ul, .arp-card-wrap ol {
+    list-style: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.arp-sorkhab-container a, .arp a, .arp-wrap a, .arp-card-wrap a {
+    text-decoration: none !important;
+    box-shadow: none !important;
+}
+
+.arp-sorkhab-container img, .arp img, .arp-wrap img, .arp-card-wrap img {
+    height: auto !important;
+    border: 0 !important;
+    max-width: 100%;
+}
+
+.arp-sorkhab-container input, .arp-sorkhab-container textarea, .arp-sorkhab-container select,
+.arp input, .arp textarea, .arp select,
+.arp-wrap input, .arp-wrap textarea, .arp-wrap select,
+.arp-card-wrap input, .arp-card-wrap textarea, .arp-card-wrap select {
+    font-family: var(--arp-font) !important;
+}
+
+.arp-sorkhab-container input:focus, .arp-sorkhab-container textarea:focus, .arp-sorkhab-container select:focus,
+.arp input:focus, .arp textarea:focus, .arp select:focus,
+.arp-wrap input:focus, .arp-wrap textarea:focus, .arp-wrap select:focus,
+.arp-card-wrap input:focus, .arp-card-wrap textarea:focus, .arp-card-wrap select:focus {
+    border-color: var(--arp-primary-500) !important;
+    box-shadow: var(--arp-shadow-glow) !important;
+    outline: none !important;
+}
+
+.arp-sorkhab-container table, .arp table, .arp-wrap table, .arp-card-wrap table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    border-spacing: 0 !important;
+    margin: 0 !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 4. SORKHAB COMPONENT CLASSES
+ *    Card anatomy: Card > Header (dark) + Body
+ *    Grid: auto-fit, minmax(280px, 1fr), gap: 24px
+ * ═══════════════════════════════════════════════════════════════════ */
+
+/* ── Sorkhab Card ────────────────────────────────────── */
+.sorkhab-card,
+.arp .sorkhab-card {
+    background: var(--arp-card-bg) !important;
+    border: 1px solid var(--arp-border) !important;
+    border-radius: var(--arp-radius-card) !important;
+    box-shadow: var(--arp-shadow) !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* ── Card Header (Sorkhab dark) ──────────────────────── */
+.sorkhab-card-header,
+.arp .sorkhab-card-header {
+    background: #1c2836 !important;
+    padding: 16px 24px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+.sorkhab-card-header h3,
+.sorkhab-card-header h4,
+.arp .sorkhab-card-header h3,
+.arp .sorkhab-card-header h4 {
+    color: #ffffff !important;
+    margin: 0 !important;
+    font-weight: 700 !important;
+}
+
+.sorkhab-card-header p,
+.arp .sorkhab-card-header p {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* ── Card Body ───────────────────────────────────────── */
+.sorkhab-card-body,
+.arp .sorkhab-card-body {
+    padding: 24px !important;
+    flex: 1 !important;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* ── Sorkhab Product Grid ────────────────────────────── */
+.arp-sorkhab-container .sorkhab-grid,
+.arp-card-wrap .sorkhab-grid,
+.arp-wrap .sorkhab-grid,
+.arp .sorkhab-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+    gap: 24px !important;
+    width: 100% !important;
+}
+
+/* ── Sorkhab Primary Button (#0066ff) ────────────────── */
+.sorkhab-btn-primary,
+.arp .sorkhab-btn-primary,
+.arp-wrap .sorkhab-btn-primary,
+.arp-card-wrap .sorkhab-btn-primary {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 40px !important;
+    padding: 10px 16px !important;
+    background: var(--arp-primary-500) !important;
+    color: #ffffff !important;
+    border: 1px solid transparent !important;
+    border-radius: 8px !important;
+    font-family: var(--arp-font) !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 20px !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    -webkit-appearance: none !important;
+    width: 100% !important;
+}
+
+.sorkhab-btn-primary:hover,
+.arp .sorkhab-btn-primary:hover {
+    background: var(--arp-primary-600) !important;
+    box-shadow: var(--arp-shadow-btn) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 5. SECTION COMPONENT (Sorkhab Section)
+ *    Anatomy: Header (Icon + Title + Badges + Actions) + Body
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .arp-section-header-flex,
+.arp-wrap .arp-section-header-flex,
+.arp-card-wrap .arp-section-header-flex {
+    padding: 20px 24px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    background: #fafafa !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+.arp .arp-section-body,
+.arp-wrap .arp-section-body,
+.arp-card-wrap .arp-section-body,
+.arp .px-6.py-5,
+.arp-wrap .px-6.py-5,
+.arp-card-wrap .px-6.py-5 {
+    padding: 24px !important;
+}
+
+.arp-section-actions {
+    margin-top: 0 !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 6. CARD BACKWARD COMPAT (Tailwind-style classes)
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .bg-white, .arp-wrap .bg-white, .arp-card-wrap .bg-white {
+    background: #ffffff !important;
+}
+
+.arp .border-gray-200, .arp-wrap .border-gray-200, .arp-card-wrap .border-gray-200 {
+    border: 1px solid var(--arp-border) !important;
+}
+
+.arp .rounded-card, .arp .rounded-section,
+.arp-wrap .rounded-card, .arp-wrap .rounded-section,
+.arp-card-wrap .rounded-card, .arp-card-wrap .rounded-section {
+    border-radius: var(--arp-radius-card) !important;
+    overflow: hidden !important;
+}
+
+.arp .shadow-card, .arp-wrap .shadow-card, .arp-card-wrap .shadow-card {
+    box-shadow: var(--arp-shadow) !important;
+}
+
+.arp .shadow-lg, .arp-wrap .shadow-lg, .arp-card-wrap .shadow-lg {
+    box-shadow: var(--arp-shadow-lg) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 7. DARK HEADERS (Sorkhab dark gradient)
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp [class*="from-dark-800"],
+.arp-wrap [class*="from-dark-800"],
+.arp-card-wrap [class*="from-dark-800"] {
+    background: linear-gradient(to left, #1c2836 0%, #243447 100%) !important;
+    color: #ffffff !important;
+}
+
+.arp [class*="from-dark-800"] h3,
+.arp [class*="from-dark-800"] h4,
+.arp-wrap [class*="from-dark-800"] h3,
+.arp-wrap [class*="from-dark-800"] h4,
+.arp-card-wrap [class*="from-dark-800"] h3,
+.arp-card-wrap [class*="from-dark-800"] h4 {
+    color: #ffffff !important;
+}
+
+/* Primary gradient header (VPS order summary, etc.) */
+.arp [class*="from-sorkhab-500"],
+.arp-wrap [class*="from-sorkhab-500"],
+.arp-card-wrap [class*="from-sorkhab-500"] {
+    background: linear-gradient(to left, var(--arp-primary-500) 0%, var(--arp-primary-600) 100%) !important;
+    color: #ffffff !important;
+}
+
+.arp [class*="from-sorkhab-500"] h3,
+.arp [class*="from-sorkhab-500"] h4,
+.arp-wrap [class*="from-sorkhab-500"] h3,
+.arp-wrap [class*="from-sorkhab-500"] h4,
+.arp-card-wrap [class*="from-sorkhab-500"] h3,
+.arp-card-wrap [class*="from-sorkhab-500"] h4 {
+    color: #ffffff !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 8. GRID SYSTEM
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .mx-auto, .arp-wrap .mx-auto, .arp-card-wrap .mx-auto {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+.arp .max-w-5xl, .arp-wrap .max-w-5xl, .arp-card-wrap .max-w-5xl {
+    max-width: 1024px !important;
+}
+
+.arp .max-w-3xl, .arp-wrap .max-w-3xl, .arp-card-wrap .max-w-3xl {
+    max-width: 768px !important;
+}
+
+.arp .max-w-xl, .arp-wrap .max-w-xl, .arp-card-wrap .max-w-xl {
+    max-width: 640px !important;
+}
+
+.arp .max-w-md, .arp-wrap .max-w-md, .arp-card-wrap .max-w-md {
+    max-width: 480px !important;
+}
+
+.arp .w-full, .arp-wrap .w-full, .arp-card-wrap .w-full {
+    width: 100% !important;
+}
+
+.arp .text-center, .arp-wrap .text-center, .arp-card-wrap .text-center {
+    text-align: center !important;
+}
+
+.arp .text-right, .arp-wrap .text-right, .arp-card-wrap .text-right {
+    text-align: right !important;
+}
+
+.arp .grid, .arp-wrap .grid, .arp-card-wrap .grid {
+    display: grid !important;
+    gap: 1.25rem !important;
+    width: 100% !important;
+}
+
+.arp .grid.grid-cols-1,
+.arp-wrap .grid.grid-cols-1,
+.arp-card-wrap .grid.grid-cols-1 {
+    grid-template-columns: 1fr !important;
+}
+
+@media (min-width: 768px) {
+    /* .grid included so responsive variants match .grid.grid-cols-1
+       specificity (3 classes) and win by source order — like Tailwind. */
+    .arp .grid.md\:grid-cols-2, .arp-wrap .grid.md\:grid-cols-2, .arp-card-wrap .grid.md\:grid-cols-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (min-width: 1024px) {
+    .arp .grid.lg\:grid-cols-3, .arp-wrap .grid.lg\:grid-cols-3, .arp-card-wrap .grid.lg\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+    .arp .grid.lg\:grid-cols-4, .arp-wrap .grid.lg\:grid-cols-4, .arp-card-wrap .grid.lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 9. FLEX UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .flex, .arp-wrap .flex, .arp-card-wrap .flex { display: flex !important; }
+.arp .flex-col, .arp-wrap .flex-col, .arp-card-wrap .flex-col { flex-direction: column !important; }
+.arp .flex-wrap, .arp-wrap .flex-wrap, .arp-card-wrap .flex-wrap { flex-wrap: wrap !important; }
+.arp .flex-1, .arp-wrap .flex-1, .arp-card-wrap .flex-1 { flex: 1 !important; }
+.arp .items-center, .arp-wrap .items-center, .arp-card-wrap .items-center { align-items: center !important; }
+.arp .items-start, .arp-wrap .items-start, .arp-card-wrap .items-start { align-items: flex-start !important; }
+.arp .justify-between, .arp-wrap .justify-between, .arp-card-wrap .justify-between { justify-content: space-between !important; }
+.arp .justify-center, .arp-wrap .justify-center, .arp-card-wrap .justify-center { justify-content: center !important; }
+.arp .shrink-0, .arp-wrap .shrink-0, .arp-card-wrap .shrink-0 { flex-shrink: 0 !important; }
+.arp .min-w-0, .arp-wrap .min-w-0, .arp-card-wrap .min-w-0 { min-width: 0 !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 10. GAP UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .gap-1, .arp-wrap .gap-1, .arp-card-wrap .gap-1 { gap: 4px !important; }
+.arp .gap-2, .arp-wrap .gap-2, .arp-card-wrap .gap-2 { gap: 8px !important; }
+.arp .gap-3, .arp-wrap .gap-3, .arp-card-wrap .gap-3 { gap: 12px !important; }
+.arp .gap-4, .arp-wrap .gap-4, .arp-card-wrap .gap-4 { gap: 16px !important; }
+.arp .gap-5, .arp-wrap .gap-5, .arp-card-wrap .gap-5 { gap: 20px !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 11. PADDING UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .p-5, .arp-wrap .p-5, .arp-card-wrap .p-5 { padding: 20px !important; }
+.arp .p-6, .arp-wrap .p-6, .arp-card-wrap .p-6 { padding: 24px !important; }
+.arp .p-8, .arp-wrap .p-8, .arp-card-wrap .p-8 { padding: 32px !important; }
+.arp .px-4, .arp-wrap .px-4, .arp-card-wrap .px-4 { padding-left: 16px !important; padding-right: 16px !important; }
+.arp .px-5, .arp-wrap .px-5, .arp-card-wrap .px-5 { padding-left: 20px !important; padding-right: 20px !important; }
+.arp .px-6, .arp-wrap .px-6, .arp-card-wrap .px-6 { padding-left: 24px !important; padding-right: 24px !important; }
+.arp .py-2, .arp-wrap .py-2, .arp-card-wrap .py-2 { padding-top: 8px !important; padding-bottom: 8px !important; }
+.arp .py-3, .arp-wrap .py-3, .arp-card-wrap .py-3 { padding-top: 12px !important; padding-bottom: 12px !important; }
+.arp .py-4, .arp-wrap .py-4, .arp-card-wrap .py-4 { padding-top: 16px !important; padding-bottom: 16px !important; }
+.arp .py-5, .arp-wrap .py-5, .arp-card-wrap .py-5 { padding-top: 20px !important; padding-bottom: 20px !important; }
+.arp .py-6, .arp-wrap .py-6, .arp-card-wrap .py-6 { padding-top: 24px !important; padding-bottom: 24px !important; }
+.arp .py-8, .arp-wrap .py-8, .arp-card-wrap .py-8 { padding-top: 32px !important; padding-bottom: 32px !important; }
+.arp .py-12, .arp-wrap .py-12, .arp-card-wrap .py-12 { padding-top: 48px !important; padding-bottom: 48px !important; }
+.arp .pt-2, .arp-wrap .pt-2, .arp-card-wrap .pt-2 { padding-top: 8px !important; }
+.arp .pt-4, .arp-wrap .pt-4, .arp-card-wrap .pt-4 { padding-top: 16px !important; }
+.arp .pb-4, .arp-wrap .pb-4, .arp-card-wrap .pb-4 { padding-bottom: 16px !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 12. MARGIN UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .mb-1, .arp-wrap .mb-1, .arp-card-wrap .mb-1 { margin-bottom: 4px !important; }
+.arp .mb-3, .arp-wrap .mb-3, .arp-card-wrap .mb-3 { margin-bottom: 12px !important; }
+.arp .mb-4, .arp-wrap .mb-4, .arp-card-wrap .mb-4 { margin-bottom: 16px !important; }
+.arp .mb-5, .arp-wrap .mb-5, .arp-card-wrap .mb-5 { margin-bottom: 20px !important; }
+.arp .mt-1, .arp-wrap .mt-1, .arp-card-wrap .mt-1 { margin-top: 4px !important; }
+
+.arp .space-y-4 > * + *, .arp-wrap .space-y-4 > * + *, .arp-card-wrap .space-y-4 > * + * { margin-top: 16px !important; }
+.arp .space-y-5 > * + *, .arp-wrap .space-y-5 > * + *, .arp-card-wrap .space-y-5 > * + * { margin-top: 20px !important; }
+.arp .space-y-3 > * + *, .arp-wrap .space-y-3 > * + *, .arp-card-wrap .space-y-3 > * + * { margin-top: 12px !important; }
+.arp .space-y-2 > * + *, .arp-wrap .space-y-2 > * + *, .arp-card-wrap .space-y-2 > * + * { margin-top: 8px !important; }
+.arp .space-y-1\\.5 > * + *, .arp-wrap .space-y-1\\.5 > * + *, .arp-card-wrap .space-y-1\\.5 > * + * { margin-top: 6px !important; }
+
+.arp .-mx-3, .arp-wrap .-mx-3, .arp-card-wrap .-mx-3 { margin-left: -12px !important; margin-right: -12px !important; }
+.arp .-mx-5, .arp-wrap .-mx-5, .arp-card-wrap .-mx-5 { margin-left: -20px !important; margin-right: -20px !important; }
+.arp .mb-0\\.5, .arp-wrap .mb-0\\.5, .arp-card-wrap .mb-0\\.5 { margin-bottom: 2px !important; }
+.arp .mt-0\\.5, .arp-wrap .mt-0\\.5, .arp-card-wrap .mt-0\\.5 { margin-top: 2px !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 13. TYPOGRAPHY
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .text-xs, .arp-wrap .text-xs, .arp-card-wrap .text-xs { font-size: 12px !important; line-height: 16px !important; }
+.arp .text-sm, .arp-wrap .text-sm, .arp-card-wrap .text-sm { font-size: 14px !important; line-height: 20px !important; }
+.arp .text-base, .arp-wrap .text-base, .arp-card-wrap .text-base { font-size: 16px !important; line-height: 24px !important; }
+.arp .text-lg, .arp-wrap .text-lg, .arp-card-wrap .text-lg { font-size: 18px !important; line-height: 28px !important; }
+.arp .text-xl, .arp-wrap .text-xl, .arp-card-wrap .text-xl { font-size: 20px !important; line-height: 28px !important; }
+.arp .text-2xl, .arp-wrap .text-2xl, .arp-card-wrap .text-2xl { font-size: 24px !important; line-height: 32px !important; }
+.arp .text-3xl, .arp-wrap .text-3xl, .arp-card-wrap .text-3xl { font-size: 30px !important; line-height: 36px !important; }
+.arp .text-4xl, .arp-wrap .text-4xl, .arp-card-wrap .text-4xl { font-size: 36px !important; line-height: 40px !important; }
+
+.arp .text-\\[10px\\], .arp-wrap .text-\\[10px\\], .arp-card-wrap .text-\\[10px\\] { font-size: 10px !important; }
+
+.arp .font-bold, .arp-wrap .font-bold, .arp-card-wrap .font-bold { font-weight: 700 !important; }
+.arp .font-semibold, .arp-wrap .font-semibold, .arp-card-wrap .font-semibold { font-weight: 600 !important; }
+.arp .font-medium, .arp-wrap .font-medium, .arp-card-wrap .font-medium { font-weight: 500 !important; }
+.arp .font-extrabold, .arp-wrap .font-extrabold, .arp-card-wrap .font-extrabold { font-weight: 800 !important; }
+
+.arp .uppercase, .arp-wrap .uppercase, .arp-card-wrap .uppercase { text-transform: uppercase !important; }
+.arp .tracking-wider, .arp-wrap .tracking-wider, .arp-card-wrap .tracking-wider { letter-spacing: 0.05em !important; }
+
+.arp .leading-none, .arp-wrap .leading-none, .arp-card-wrap .leading-none { line-height: 1 !important; }
+
+.arp .whitespace-nowrap, .arp-wrap .whitespace-nowrap, .arp-card-wrap .whitespace-nowrap { white-space: nowrap !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 14. TEXT COLOR UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .text-white, .arp-wrap .text-white, .arp-card-wrap .text-white { color: #ffffff !important; }
+.arp .text-dark-800, .arp-wrap .text-dark-800, .arp-card-wrap .text-dark-800 { color: #1c2836 !important; }
+.arp .text-gray-300, .arp-wrap .text-gray-300, .arp-card-wrap .text-gray-300 { color: #d1d5db !important; }
+.arp .text-gray-400, .arp-wrap .text-gray-400, .arp-card-wrap .text-gray-400 { color: #9ca3af !important; }
+.arp .text-gray-500, .arp-wrap .text-gray-500, .arp-card-wrap .text-gray-500 { color: #6b7280 !important; }
+.arp .text-gray-600, .arp-wrap .text-gray-600, .arp-card-wrap .text-gray-600 { color: #4b5563 !important; }
+.arp .text-gray-700, .arp-wrap .text-gray-700, .arp-card-wrap .text-gray-700 { color: #374151 !important; }
+.arp .text-gray-800, .arp-wrap .text-gray-800, .arp-card-wrap .text-gray-800 { color: #1f2937 !important; }
+
+.arp .text-sorkhab-500, .arp .text-primary-500,
+.arp-wrap .text-sorkhab-500, .arp-wrap .text-primary-500,
+.arp-card-wrap .text-sorkhab-500, .arp-card-wrap .text-primary-500 {
+    color: var(--arp-primary-500) !important;
+}
+
+.arp .text-primary-700, .arp-wrap .text-primary-700, .arp-card-wrap .text-primary-700 {
+    color: var(--arp-primary-700) !important;
+}
+
+.arp .text-success-500, .arp .text-green-500,
+.arp-wrap .text-success-500, .arp-wrap .text-green-500,
+.arp-card-wrap .text-success-500, .arp-card-wrap .text-green-500 {
+    color: #22c55e !important;
+}
+
+.arp .text-success-600, .arp .text-green-600,
+.arp-wrap .text-success-600, .arp-wrap .text-green-600,
+.arp-card-wrap .text-success-600, .arp-card-wrap .text-green-600 {
+    color: #16a34a !important;
+}
+
+.arp .text-success-700, .arp .text-success-800,
+.arp .text-green-700, .arp .text-green-800,
+.arp-wrap .text-success-700, .arp-wrap .text-success-800,
+.arp-wrap .text-green-700, .arp-wrap .text-green-800,
+.arp-card-wrap .text-success-700, .arp-card-wrap .text-success-800,
+.arp-card-wrap .text-green-700, .arp-card-wrap .text-green-800 {
+    color: #15803d !important;
+}
+
+.arp .text-danger-500, .arp .text-red-500,
+.arp-wrap .text-danger-500, .arp-wrap .text-red-500,
+.arp-card-wrap .text-danger-500, .arp-card-wrap .text-red-500 {
+    color: #ef4444 !important;
+}
+
+.arp .text-danger-600, .arp .text-red-600,
+.arp-wrap .text-danger-600, .arp-wrap .text-red-600,
+.arp-card-wrap .text-danger-600, .arp-card-wrap .text-red-600 {
+    color: #dc2626 !important;
+}
+
+.arp .text-danger-700, .arp .text-danger-800,
+.arp .text-red-700, .arp .text-red-800,
+.arp-wrap .text-danger-700, .arp-wrap .text-danger-800,
+.arp-wrap .text-red-700, .arp-wrap .text-red-800,
+.arp-card-wrap .text-danger-700, .arp-card-wrap .text-danger-800,
+.arp-card-wrap .text-red-700, .arp-card-wrap .text-red-800 {
+    color: #b91c1c !important;
+}
+
+.arp .text-warning-700, .arp .text-warning-800,
+.arp .text-yellow-700, .arp .text-yellow-800,
+.arp-wrap .text-warning-700, .arp-wrap .text-warning-800,
+.arp-wrap .text-yellow-700, .arp-wrap .text-yellow-800,
+.arp-card-wrap .text-warning-700, .arp-card-wrap .text-warning-800,
+.arp-card-wrap .text-yellow-700, .arp-card-wrap .text-yellow-800 {
+    color: #92400e !important;
+}
+
+.arp .text-primary-800, .arp-wrap .text-primary-800, .arp-card-wrap .text-primary-800 {
+    color: var(--arp-primary-800) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 15. BACKGROUND COLOR UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .bg-sorkhab-50, .arp .bg-primary-50,
+.arp-wrap .bg-sorkhab-50, .arp-wrap .bg-primary-50,
+.arp-card-wrap .bg-sorkhab-50, .arp-card-wrap .bg-primary-50 {
+    background-color: var(--arp-primary-50) !important;
+}
+
+.arp .bg-sorkhab-100, .arp .bg-primary-100,
+.arp-wrap .bg-sorkhab-100, .arp-wrap .bg-primary-100,
+.arp-card-wrap .bg-sorkhab-100, .arp-card-wrap .bg-primary-100 {
+    background-color: var(--arp-primary-100) !important;
+}
+
+.arp .bg-gray-50, .arp-wrap .bg-gray-50, .arp-card-wrap .bg-gray-50 { background-color: #f9fafb !important; }
+.arp .bg-gray-100, .arp-wrap .bg-gray-100, .arp-card-wrap .bg-gray-100 { background-color: #f3f4f6 !important; }
+
+.arp .bg-green-50, .arp-wrap .bg-green-50, .arp-card-wrap .bg-green-50 { background-color: #f0fdf4 !important; }
+.arp .bg-green-100, .arp-wrap .bg-green-100, .arp-card-wrap .bg-green-100 { background-color: #dcfce7 !important; }
+
+.arp .bg-success-50, .arp-wrap .bg-success-50, .arp-card-wrap .bg-success-50 { background-color: #f0fdf4 !important; }
+.arp .bg-success-100, .arp-wrap .bg-success-100, .arp-card-wrap .bg-success-100 { background-color: #dcfce7 !important; }
+
+.arp .bg-red-50, .arp-wrap .bg-red-50, .arp-card-wrap .bg-red-50 { background-color: #fef2f2 !important; }
+.arp .bg-red-100, .arp-wrap .bg-red-100, .arp-card-wrap .bg-red-100 { background-color: #fee2e2 !important; }
+
+.arp .bg-danger-50, .arp-wrap .bg-danger-50, .arp-card-wrap .bg-danger-50 { background-color: #fef2f2 !important; }
+.arp .bg-danger-100, .arp-wrap .bg-danger-100, .arp-card-wrap .bg-danger-100 { background-color: #fee2e2 !important; }
+.arp .bg-danger-200, .arp-wrap .bg-danger-200, .arp-card-wrap .bg-danger-200 { background-color: #fecaca !important; }
+
+.arp .bg-yellow-100, .arp-wrap .bg-yellow-100, .arp-card-wrap .bg-yellow-100 { background-color: #fef3c7 !important; }
+.arp .bg-warning-100, .arp-wrap .bg-warning-100, .arp-card-wrap .bg-warning-100 { background-color: #fef3c7 !important; }
+.arp .bg-warning-50, .arp-wrap .bg-warning-50, .arp-card-wrap .bg-warning-50 { background-color: #fffbeb !important; }
+
+.arp .bg-sorkhab-50\\/50, .arp-wrap .bg-sorkhab-50\\/50, .arp-card-wrap .bg-sorkhab-50\\/50 {
+    background-color: rgba(232, 242, 255, 0.5) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 16. BORDER UTILITIES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .border, .arp-wrap .border, .arp-card-wrap .border { border: 1px solid #e5e7eb !important; }
+.arp .border-b, .arp-wrap .border-b, .arp-card-wrap .border-b { border-bottom: 1px solid #e5e7eb !important; }
+.arp .border-t, .arp-wrap .border-t, .arp-card-wrap .border-t { border-top: 1px solid #e5e7eb !important; }
+.arp .border-gray-100, .arp-wrap .border-gray-100, .arp-card-wrap .border-gray-100 { border-color: #f3f4f6 !important; }
+.arp .border-gray-200, .arp-wrap .border-gray-200, .arp-card-wrap .border-gray-200 { border-color: #e5e7eb !important; }
+.arp .border-green-200, .arp-wrap .border-green-200, .arp-card-wrap .border-green-200 { border-color: #bbf7d0 !important; }
+.arp .border-success-200, .arp-wrap .border-success-200, .arp-card-wrap .border-success-200 { border-color: #bbf7d0 !important; }
+.arp .border-red-200, .arp-wrap .border-red-200, .arp-card-wrap .border-red-200 { border-color: #fecaca !important; }
+.arp .border-danger-200, .arp-wrap .border-danger-200, .arp-card-wrap .border-danger-200 { border-color: #fecaca !important; }
+.arp .border-warning-200, .arp-wrap .border-warning-200, .arp-card-wrap .border-warning-200 { border-color: #fde68a !important; }
+.arp .border-primary-200, .arp-wrap .border-primary-200, .arp-card-wrap .border-primary-200 {    border-color: var(--arp-primary-200) !important; }
+
+.arp .border-2, .arp-wrap .border-2, .arp-card-wrap .border-2 { border-width: 2px !important; }
+.arp .border-sorkhab-500, .arp .border-primary-500,
+.arp-wrap .border-sorkhab-500, .arp-wrap .border-primary-500,
+.arp-card-wrap .border-sorkhab-500, .arp-card-wrap .border-primary-500 {
+    border-color: var(--arp-primary-500) !important;
+}
+.arp .border-sorkhab-300, .arp .border-primary-300,
+.arp-wrap .border-sorkhab-300, .arp-wrap .border-primary-300,
+.arp-card-wrap .border-sorkhab-300, .arp-card-wrap .border-primary-300 {
+    border-color: var(--arp-primary-300) !important;
+}
+.arp .border-0, .arp-wrap .border-0, .arp-card-wrap .border-0 { border: 0 !important; }
+.arp .border-r-0, .arp-wrap .border-r-0, .arp-card-wrap .border-r-0 { border-right: 0 !important; }
+.arp .border-l-0, .arp-wrap .border-l-0, .arp-card-wrap .border-l-0 { border-left: 0 !important; }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 17. BUTTONS (Sorkhab Button Component)
+ *    Sizes: md h-40px, sm h-32px
+ *    Variants: primary, secondary, ghost, tertiary, danger, upgrade
+ * ═══════════════════════════════════════════════════════════════════ */
+
+/* ── Primary CTA (bg-sorkhab-500 / bg-primary-500) ──── */
+.arp a[class*="bg-sorkhab-500"], .arp a[class*="bg-primary-500"],
+.arp button[class*="bg-sorkhab-500"], .arp button[class*="bg-primary-500"],
+.arp-wrap a[class*="bg-sorkhab-500"], .arp-wrap a[class*="bg-primary-500"],
+.arp-wrap button[class*="bg-sorkhab-500"], .arp-wrap button[class*="bg-primary-500"],
+.arp-card-wrap a[class*="bg-sorkhab-500"], .arp-card-wrap a[class*="bg-primary-500"],
+.arp-card-wrap button[class*="bg-sorkhab-500"], .arp-card-wrap button[class*="bg-primary-500"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    min-height: 40px !important;
+    padding: 10px 16px !important;
+    background: var(--arp-primary-500) !important;
+    color: #ffffff !important;
+    border: 1px solid transparent !important;
+    border-radius: var(--arp-radius-card) !important;
+    font-family: var(--arp-font) !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    line-height: 20px !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    -webkit-appearance: none !important;
+}
+
+.arp a[class*="bg-sorkhab-500"]:hover, .arp a[class*="bg-primary-500"]:hover,
+.arp button[class*="bg-sorkhab-500"]:hover, .arp button[class*="bg-primary-500"]:hover,
+.arp-wrap a[class*="bg-sorkhab-500"]:hover, .arp-wrap a[class*="bg-primary-500"]:hover,
+.arp-wrap button[class*="bg-sorkhab-500"]:hover, .arp-wrap button[class*="bg-primary-500"]:hover,
+.arp-card-wrap a[class*="bg-sorkhab-500"]:hover, .arp-card-wrap a[class*="bg-primary-500"]:hover,
+.arp-card-wrap button[class*="bg-sorkhab-500"]:hover, .arp-card-wrap button[class*="bg-primary-500"]:hover {
+    background: var(--arp-primary-600) !important;
+    box-shadow: var(--arp-shadow-btn) !important;
+}
+
+/* Block-level primary buttons */
+.arp a.block[class*="bg-sorkhab-500"],
+.arp a.block[class*="bg-primary-500"],
+.arp-wrap a.block[class*="bg-sorkhab-500"],
+.arp-wrap a.block[class*="bg-primary-500"],
+.arp-card-wrap a.block[class*="bg-sorkhab-500"],
+.arp-card-wrap a.block[class*="bg-primary-500"] {
+    display: flex !important;
+    width: 100% !important;
+}
+
+/* ── Upgrade Button (gradient primary) ───────────────── */
+.arp button[class*="from-primary-500"],
+.arp a[class*="from-primary-500"],
+.arp-wrap button[class*="from-primary-500"],
+.arp-wrap a[class*="from-primary-500"],
+.arp-card-wrap button[class*="from-primary-500"],
+.arp-card-wrap a[class*="from-primary-500"] {
+    background: linear-gradient(to right, var(--arp-primary-500), var(--arp-primary-600)) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    box-shadow: var(--arp-shadow-btn) !important;
+}
+
+.arp button[class*="from-primary-500"]:hover,
+.arp a[class*="from-primary-500"]:hover,
+.arp-wrap button[class*="from-primary-500"]:hover,
+.arp-wrap a[class*="from-primary-500"]:hover,
+.arp-card-wrap button[class*="from-primary-500"]:hover,
+.arp-card-wrap a[class*="from-primary-500"]:hover {
+    box-shadow: 0 8px 24px rgba(0, 102, 255, 0.3) !important;
+}
+
+/* ── Secondary / Cancel buttons ──────────────────────── */
+.arp a[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]),
+.arp button[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]),
+.arp-wrap a[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]),
+.arp-wrap button[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]),
+.arp-card-wrap a[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]),
+.arp-card-wrap button[class*="border-gray-200"]:not([class*="bg-sorkhab"]):not([class*="bg-primary"]):not([class*="from-"]) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 40px !important;
+    padding: 10px 16px !important;
+    background: #ffffff !important;
+    color: #374151 !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: var(--arp-radius-card) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.arp a[class*="border-gray-200"]:hover, .arp button[class*="border-gray-200"]:hover,
+.arp-wrap a[class*="border-gray-200"]:hover, .arp-wrap button[class*="border-gray-200"]:hover,
+.arp-card-wrap a[class*="border-gray-200"]:hover, .arp-card-wrap button[class*="border-gray-200"]:hover {
+    background: #f9fafb !important;
+}
+
+/* ── Ghost buttons ───────────────────────────────────── */
+.arp button[class*="bg-transparent"],
+.arp a[class*="bg-transparent"],
+.arp-wrap button[class*="bg-transparent"],
+.arp-wrap a[class*="bg-transparent"],
+.arp-card-wrap button[class*="bg-transparent"],
+.arp-card-wrap a[class*="bg-transparent"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 40px !important;
+    padding: 10px 16px !important;
+    background: transparent !important;
+    color: #6b7280 !important;
+    border: 1px solid transparent !important;
+    border-radius: var(--arp-radius-card) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.arp button[class*="bg-transparent"]:hover, .arp a[class*="bg-transparent"]:hover,
+.arp-wrap button[class*="bg-transparent"]:hover, .arp-wrap a[class*="bg-transparent"]:hover,
+.arp-card-wrap button[class*="bg-transparent"]:hover, .arp-card-wrap a[class*="bg-transparent"]:hover {
+    background: #f3f4f6 !important;
+}
+
+/* ── Danger buttons ──────────────────────────────────── */
+.arp button[class*="bg-danger-500"],
+.arp-wrap button[class*="bg-danger-500"],
+.arp-card-wrap button[class*="bg-danger-500"] {
+    background: #ef4444 !important;
+    color: #ffffff !important;
+    border: 1px solid transparent !important;
+}
+
+.arp button[class*="bg-danger-500"]:hover,
+.arp-wrap button[class*="bg-danger-500"]:hover,
+.arp-card-wrap button[class*="bg-danger-500"]:hover {
+    background: #dc2626 !important;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.3) !important;
+}
+
+/* ── Tertiary buttons ────────────────────────────────── */
+.arp button[class*="bg-gray-100"],
+.arp a[class*="bg-gray-100"],
+.arp-wrap button[class*="bg-gray-100"],
+.arp-wrap a[class*="bg-gray-100"],
+.arp-card-wrap button[class*="bg-gray-100"],
+.arp-card-wrap a[class*="bg-gray-100"] {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 40px !important;
+    padding: 10px 16px !important;
+    background: #f3f4f6 !important;
+    color: #4b5563 !important;
+    border: 1px solid transparent !important;
+    border-radius: var(--arp-radius-card) !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.arp button[class*="bg-gray-100"]:hover, .arp a[class*="bg-gray-100"]:hover,
+.arp-wrap button[class*="bg-gray-100"]:hover, .arp-wrap a[class*="bg-gray-100"]:hover,
+.arp-card-wrap button[class*="bg-gray-100"]:hover, .arp-card-wrap a[class*="bg-gray-100"]:hover {
+    background: #e5e7eb !important;
+}
+
+/* ── Tertiary danger buttons ─────────────────────────── */
+.arp button[class*="bg-danger-50"],
+.arp a[class*="bg-danger-50"],
+.arp-wrap button[class*="bg-danger-50"],
+.arp-wrap a[class*="bg-danger-50"],
+.arp-card-wrap button[class*="bg-danger-50"],
+.arp-card-wrap a[class*="bg-danger-50"] {
+    background: #fef2f2 !important;
+    color: #b91c1c !important;
+    border: 1px solid #fecaca !important;
+}
+
+/* ── Small buttons (h-32, radius-8) ──────────────────── */
+.arp a.h-8, .arp button.h-8,
+.arp-wrap a.h-8, .arp-wrap button.h-8,
+.arp-card-wrap a.h-8, .arp-card-wrap button.h-8 {
+    min-height: 32px !important;
+    font-size: 12px !important;
+    line-height: 16px !important;
+    padding: 6px 16px !important;
+    border-radius: var(--arp-radius) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 18. TABLES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp table, .arp-wrap table, .arp-card-wrap table {
+    font-size: 14px !important;
+    text-align: right !important;
+}
+
+.arp thead th, .arp-wrap thead th, .arp-card-wrap thead th {
+    background: #1c2836 !important;
+    color: #ffffff !important;
+    padding: 12px 16px !important;
+    text-align: right !important;
+    font-weight: 600 !important;
+    font-size: 12px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.03em !important;
+    border: 0 !important;
+}
+
+.arp tbody td, .arp-wrap tbody td, .arp-card-wrap tbody td {
+    padding: 10px 16px !important;
+    border-bottom: 1px solid #f3f4f6 !important;
+    text-align: right !important;
+    color: var(--arp-text) !important;
+    font-size: 13px !important;
+}
+
+.arp tbody tr:nth-child(even), .arp-wrap tbody tr:nth-child(even), .arp-card-wrap tbody tr:nth-child(even) {
+    background: #f9fafb !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 19. FORMS & INPUTS
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp input[type="text"], .arp input[type="number"], .arp input[type="email"],
+.arp input[type="password"], .arp input[type="url"], .arp textarea,
+.arp-wrap input[type="text"], .arp-wrap input[type="number"], .arp-wrap input[type="email"],
+.arp-wrap input[type="password"], .arp-wrap input[type="url"], .arp-wrap textarea,
+.arp-card-wrap input[type="text"], .arp-card-wrap input[type="number"], .arp-card-wrap input[type="email"],
+.arp-card-wrap input[type="password"], .arp-card-wrap input[type="url"], .arp-card-wrap textarea {
+    height: 40px !important;
+    padding: 0 12px !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: var(--arp-radius) !important;
+    font-size: 14px !important;
+    background: #ffffff !important;
+    transition: all 0.2s ease !important;
+    width: 100% !important;
+    font-family: var(--arp-font) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 20. BADGES
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .rounded-full, .arp-wrap .rounded-full, .arp-card-wrap .rounded-full {
+    border-radius: 9999px !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 21. LABELS
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp label {
+    display: block !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #1c2836 !important;
+    margin-bottom: 4px !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 22. ANIMATIONS
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .transition, .arp-wrap .transition, .arp-card-wrap .transition {
+    transition: all 0.2s ease !important;
+}
+
+.arp .transition-all, .arp-wrap .transition-all, .arp-card-wrap .transition-all {
+    transition: all 0.3s ease !important;
+}
+
+@keyframes arp-shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+}
+
+.arp .arp-skeleton, .arp-wrap .arp-skeleton, .arp-card-wrap .arp-skeleton {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+    animation: arp-shimmer 1.5s infinite;
+    border-radius: 6px;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 23. VPS OPTION CARDS (Radio button grid)
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .hidden, .arp-wrap .hidden, .arp-card-wrap .hidden {
+    display: none !important;
+}
+
+.arp label[class*="border-2"] {
+    position: relative !important;
+    cursor: pointer !important;
+}
+
+.arp label[class*="border-sorkhab-500"] {
+    border-color: var(--arp-primary-500) !important;
+    background: #e8f2ff !important;
+    box-shadow: var(--arp-shadow-glow) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 24. ACCESSIBILITY
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp [aria-current="page"] {
+    background: var(--arp-primary-500) !important;
+    color: #ffffff !important;
+}
+
+.arp [role="alert"] {
+    border-radius: var(--arp-radius) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 25. TOGGLE SWITCH
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-toggle {
+    position: relative !important;
+    width: 44px !important;
+    height: 24px !important;
+    cursor: pointer !important;
+}
+
+.arp-toggle input {
+    opacity: 0 !important;
+    width: 0 !important;
+    height: 0 !important;
+}
+
+.arp-toggle-slider {
+    position: absolute !important;
+    inset: 0 !important;
+    background: #d1d5db !important;
+    border-radius: 12px !important;
+    transition: 0.2s !important;
+}
+
+.arp-toggle-slider::before {
+    content: '' !important;
+    position: absolute !important;
+    height: 18px !important;
+    width: 18px !important;
+    left: 3px !important;
+    bottom: 3px !important;
+    background: #ffffff !important;
+    border-radius: 50% !important;
+    transition: 0.2s !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
+}
+
+.arp-toggle input:checked + .arp-toggle-slider {
+    background: var(--arp-primary-500) !important;
+}
+
+.arp-toggle input:checked + .arp-toggle-slider::before {
+    transform: translateX(20px) !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 26. SPINNER
+ * ═══════════════════════════════════════════════════════════════════ */
+@keyframes arp-spin {
+    to { transform: rotate(360deg); }
+}
+
+.arp-spinner {
+    width: 20px !important;
+    height: 20px !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    border-top-color: #ffffff !important;
+    border-radius: 50% !important;
+    animation: arp-spin 0.6s linear infinite !important;
+    display: inline-block !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 27. RESPONSIVE — TABLET (≤ 768px)
+ *     Sorkhab: Padding 24→16px, header stacks actions, grids 2-col
+ * ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 768px) {
+    .arp-card-wrap, .arp-wrap, .arp {
+        margin: 12px auto !important;
+        /* Side padding so content never touches the screen edge on mobile.
+           Base rule sets padding: 0 — this later !important rule overrides it. */
+        padding: 0 16px !important;
+        width: auto !important;
+        max-width: 100% !important;
+    }
+
+    /* Fallback for tables without an .arp-table-scroll wrapper:
+       horizontal scroll instead of breaking the layout. */
+    .arp table, .arp-wrap table, .arp-card-wrap table {
+        display: block !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch !important;
+    }
+
+    /* Long unbreakable strings (resource IDs, domains, URLs). */
+    .arp td, .arp th, .arp p, .arp .arp-msg,
+    .arp-wrap td, .arp-wrap th, .arp-wrap p,
+    .arp-card-wrap td, .arp-card-wrap th, .arp-card-wrap p {
+        overflow-wrap: anywhere !important;
+    }
+
+    /* Inline action rows wrap gracefully instead of overflowing. */
+    .arp .flex:not(.flex-col), .arp-wrap .flex:not(.flex-col), .arp-card-wrap .flex:not(.flex-col) {
+        flex-wrap: wrap !important;
+    }
+
+    .arp .arp-section-header-flex,
+    .arp-wrap .arp-section-header-flex,
+    .arp-card-wrap .arp-section-header-flex,
+    .arp-section-actions {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding: 16px !important;
+    }
+
+    .arp-section-actions {
+        margin-top: 8px !important;
+    }
+
+    .arp .p-5, .arp-wrap .p-5, .arp-card-wrap .p-5 { padding: 16px !important; }
+    .arp .p-6, .arp-wrap .p-6, .arp-card-wrap .p-6 { padding: 16px !important; }
+    .arp .p-8, .arp-wrap .p-8, .arp-card-wrap .p-8 { padding: 24px !important; }
+    .arp .px-6, .arp-wrap .px-6, .arp-card-wrap .px-6 { padding-left: 16px !important; padding-right: 16px !important; }
+    .arp .py-5, .arp-wrap .py-5, .arp-card-wrap .py-5 { padding-top: 16px !important; padding-bottom: 16px !important; }
+    .arp .py-6, .arp-wrap .py-6, .arp-card-wrap .py-6 { padding-top: 20px !important; padding-bottom: 20px !important; }
+
+    .arp .text-4xl, .arp-wrap .text-4xl, .arp-card-wrap .text-4xl { font-size: 28px !important; }
+    .arp .text-3xl, .arp-wrap .text-3xl, .arp-card-wrap .text-3xl { font-size: 24px !important; }
+    .arp .text-2xl, .arp-wrap .text-2xl, .arp-card-wrap .text-2xl { font-size: 20px !important; }
+
+    .arp .grid, .arp-wrap .grid, .arp-card-wrap .grid {
+        gap: 1rem !important;
+    }
+
+    .arp .grid.md\:grid-cols-2, .arp-wrap .grid.md\:grid-cols-2, .arp-card-wrap .grid.md\:grid-cols-2 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .arp .grid.lg\:grid-cols-3, .arp-wrap .grid.lg\:grid-cols-3, .arp-card-wrap .grid.lg\:grid-cols-3 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .arp .grid.lg\:grid-cols-4, .arp-wrap .grid.lg\:grid-cols-4, .arp-card-wrap .grid.lg\:grid-cols-4 {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    /* sm: utilities mean "≥640px" — only neutralise them below 640px
+       (handled in the ≤639px block below), not across the whole ≤768px range. */
+
+    .arp .max-w-5xl, .arp-wrap .max-w-5xl, .arp-card-wrap .max-w-5xl { max-width: 100% !important; }
+    .arp .max-w-3xl, .arp-wrap .max-w-3xl, .arp-card-wrap .max-w-3xl { max-width: 100% !important; }
+
+    .arp-table-scroll, .arp .arp-table-scroll, .arp-wrap .arp-table-scroll {
+        position: relative !important;
+    }
+
+    .arp .flex.items-center.justify-between,
+    .arp-wrap .flex.items-center.justify-between,
+    .arp-card-wrap .flex.items-center.justify-between {
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+    }
+
+    .sorkhab-card-header {
+        flex-wrap: wrap !important;
+    }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 28. RESPONSIVE — MOBILE (≤ 480px)
+ *     Sorkhab: Tightest padding, single column, smaller text
+ * ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 480px) {
+    .arp-card-wrap, .arp-wrap, .arp {
+        margin: 8px auto !important;
+    }
+
+    .arp .p-5, .arp-wrap .p-5, .arp-card-wrap .p-5 { padding: 12px !important; }
+    .arp .p-6, .arp-wrap .p-6, .arp-card-wrap .p-6 { padding: 12px !important; }
+    .arp .px-6, .arp-wrap .px-6, .arp-card-wrap .px-6 { padding-left: 12px !important; padding-right: 12px !important; }
+    .arp .px-4, .arp-wrap .px-4, .arp-card-wrap .px-4 { padding-left: 12px !important; padding-right: 12px !important; }
+    .arp .py-5, .arp-wrap .py-5, .arp-card-wrap .py-5 { padding-top: 12px !important; padding-bottom: 12px !important; }
+    .arp .py-6, .arp-wrap .py-6, .arp-card-wrap .py-6 { padding-top: 16px !important; padding-bottom: 16px !important; }
+
+    /* Only collapse LAYOUT grids (responsive-prefixed) to one column.
+       Plain .grid (option cards, stat tiles) keeps its auto columns. */
+    .arp .grid.md\:grid-cols-2, .arp-wrap .grid.md\:grid-cols-2, .arp-card-wrap .grid.md\:grid-cols-2,
+    .arp .grid.lg\:grid-cols-3, .arp-wrap .grid.lg\:grid-cols-3, .arp-card-wrap .grid.lg\:grid-cols-3,
+    .arp .grid.lg\:grid-cols-4, .arp-wrap .grid.lg\:grid-cols-4, .arp-card-wrap .grid.lg\:grid-cols-4 {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Small option/stat grids fit 2 per row even on narrow phones. */
+    .arp .grid:not([class*="grid-cols"]):not(.md\:grid-cols-2):not(.lg\:grid-cols-3):not(.lg\:grid-cols-4),
+    .arp-wrap .grid:not([class*="grid-cols"]):not(.md\:grid-cols-2):not(.lg\:grid-cols-3):not(.lg\:grid-cols-4),
+    .arp-card-wrap .grid:not([class*="grid-cols"]):not(.md\:grid-cols-2):not(.lg\:grid-cols-3):not(.lg\:grid-cols-4) {
+        grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)) !important;
+    }
+
+    .arp .text-4xl, .arp-wrap .text-4xl, .arp-card-wrap .text-4xl { font-size: 24px !important; }
+    .arp .text-3xl, .arp-wrap .text-3xl, .arp-card-wrap .text-3xl { font-size: 20px !important; }
+
+    .arp .gap-3, .arp-wrap .gap-3, .arp-card-wrap .gap-3 { gap: 8px !important; }
+    .arp .gap-5, .arp-wrap .gap-5, .arp-card-wrap .gap-5 { gap: 12px !important; }
+
+    .arp a[class*="bg-sorkhab-500"], .arp button[class*="bg-sorkhab-500"],
+    .arp a[class*="bg-primary-500"], .arp button[class*="bg-primary-500"],
+    .arp-wrap a[class*="bg-sorkhab-500"], .arp-wrap button[class*="bg-sorkhab-500"],
+    .arp-wrap a[class*="bg-primary-500"], .arp-wrap button[class*="bg-primary-500"],
+    .arp-card-wrap a[class*="bg-sorkhab-500"], .arp-card-wrap button[class*="bg-sorkhab-500"],
+    .arp-card-wrap a[class*="bg-primary-500"], .arp-card-wrap button[class*="bg-primary-500"] {
+        min-height: 36px !important;
+        font-size: 13px !important;
+        padding: 8px 14px !important;
+    }
+
+    .arp .space-y-4 > * + *, .arp-wrap .space-y-4 > * + *, .arp-card-wrap .space-y-4 > * + * {
+        margin-top: 12px !important;
+    }
+    .arp .space-y-5 > * + *, .arp-wrap .space-y-5 > * + *, .arp-card-wrap .space-y-5 > * + * {
+        margin-top: 12px !important;
+    }
+    .arp .mb-5, .arp-wrap .mb-5, .arp-card-wrap .mb-5 { margin-bottom: 16px !important; }
+
+    .arp .flex.flex-col.sm\:flex-row, .arp-wrap .flex.flex-col.sm\:flex-row, .arp-card-wrap .flex.flex-col.sm\:flex-row {
+        flex-direction: column !important;
+    }
+
+    .sorkhab-card-header {
+        padding: 12px 16px !important;
+    }
+
+    .sorkhab-card-body {
+        padding: 16px !important;
+    }
+
+    .sorkhab-grid {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+    }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 28b. RESPONSIVE — SMALL MOBILE (≤ 639px)
+ *      Neutralise sm: utilities only where they don't apply yet.
+ * ═══════════════════════════════════════════════════════════════════ */
+@media (max-width: 639px) {
+    .arp .sm\:flex-row, .arp-wrap .sm\:flex-row, .arp-card-wrap .sm\:flex-row {
+        flex-direction: column !important;
+    }
+    .arp .sm\:items-center, .arp-wrap .sm\:items-center, .arp-card-wrap .sm\:items-center {
+        align-items: stretch !important;
+    }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 29. RESPONSIVE — DESKTOP (≥ 1024px)
+ *     Sorkhab: Full layout, max-width containers, 3-4 col grids
+ * ═══════════════════════════════════════════════════════════════════ */
+@media (min-width: 1024px) {
+    .arp .grid.lg\:grid-cols-3, .arp-wrap .grid.lg\:grid-cols-3, .arp-card-wrap .grid.lg\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    .arp .grid.lg\:grid-cols-4, .arp-wrap .grid.lg\:grid-cols-4, .arp-card-wrap .grid.lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 30. ARBITRARY VALUE CLASSES
+ *     For Tailwind JIT values used in PHP markup
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp .min-w-\\[32px\\], .arp-wrap .min-w-\\[32px\\], .arp-card-wrap .min-w-\\[32px\\] {
+    min-width: 32px !important;
+}
+
+.arp .min-w-\\[64px\\], .arp-wrap .min-w-\\[64px\\], .arp-card-wrap .min-w-\\[64px\\] {
+    min-width: 64px !important;
+}
+
+.arp .min-w-\\[80px\\], .arp-wrap .min-w-\\[80px\\], .arp-card-wrap .min-w-\\[80px\\] {
+    min-width: 80px !important;
+}
+
+.arp .max-w-\\[60\\%\\], .arp-wrap .max-w-\\[60\\%\\], .arp-card-wrap .max-w-\\[60\\%\\] {
+    max-width: 60% !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 31. ARBITRARY VALUE CLASSES — RESPONSIVE
+ * ═══════════════════════════════════════════════════════════════════ */
+@media (min-width: 640px) {
+    .arp .sm\:p-3, .arp-wrap .sm\:p-3, .arp-card-wrap .sm\:p-3 { padding: 12px !important; }
+    .arp .sm\:flex-row, .arp-wrap .sm\:flex-row, .arp-card-wrap .sm\:flex-row { flex-direction: row !important; }
+    .arp .sm\:items-center, .arp-wrap .sm\:items-center, .arp-card-wrap .sm\:items-center { align-items: center !important; }
+    .arp .sm\:justify-between, .arp-wrap .sm\:justify-between, .arp-card-wrap .sm\:justify-between { justify-content: space-between !important; }
+    .arp .sm\:min-w-\\[80px\\], .arp-wrap .sm\:min-w-\\[80px\\], .arp-card-wrap .sm\:min-w-\\[80px\\] {
+        min-width: 80px !important;
+    }
+}
+
+.arp .sm\:p-3, .arp-wrap .sm\:p-3, .arp-card-wrap .sm\:p-3 {
+    padding: 8px !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 32. TABLE SCROLL (Responsive)
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-table-scroll {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
+.arp-table-scroll table {
+    min-width: 580px !important;
+}
+
+
+/* ═══════════════════════════════════════════════════════════════════
+ * 33. CHAT COMPONENT (Agent Chat)
+ * ═══════════════════════════════════════════════════════════════════ */
+.arp-chat-wrap {
+    font-family: var(--arp-font) !important;
+    direction: rtl !important;
+    max-width: 720px !important;
+    margin: 1rem auto !important;
+    background: #ffffff !important;
+    border: 1px solid var(--arp-border) !important;
+    border-radius: var(--arp-radius-card) !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.arp-chat-header {
+    background: #1c2836 !important;
+    color: #ffffff !important;
+    padding: 16px 20px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.arp-chat-header h4 {
+    margin: 0 !important;
+    font-size: 16px !important;
+    color: #ffffff !important;
+}
+
+.arp-chat-header .arp-avatar {
+    width: 40px !important;
+    height: 40px !important;
+    background: var(--arp-primary-500) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 1.2rem !important;
+}
+
+.arp-chat-header .arp-status-dot {
+    width: 8px !important;
+    height: 8px !important;
+    background: #28a745 !important;
+    border-radius: 50% !important;
+    margin-right: auto !important;
+}
+
+.arp-chat-messages {
+    /* Fills available screen on short devices, capped at 420px on laptops. */
+    height: auto !important;
+    min-height: 280px !important;
+    max-height: 420px !important;
+    overflow-y: auto !important;
+    padding: 16px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    background: #f4f6f8 !important;
+}
+
+.arp-msg {
+    max-width: 80% !important;
+    padding: 10px 16px !important;
+    border-radius: 12px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+    word-wrap: break-word !important;
+    position: relative !important;
+}
+
+.arp-msg--user {
+    align-self: flex-start !important;
+    background: var(--arp-primary-500) !important;
+    color: #ffffff !important;
+    border-bottom-right-radius: 4px !important;
+}
+
+.arp-msg--assistant {
+    align-self: flex-end !important;
+    background: #ffffff !important;
+    color: #212529 !important;
+    border: 1px solid var(--arp-border) !important;
+    border-bottom-left-radius: 4px !important;
+}
+
+.arp-msg--tool {
+    align-self: flex-end !important;
+    background: #e9ecef !important;
+    color: #495057 !important;
+    font-size: 12px !important;
+    font-family: 'Courier New', monospace !important;
+    border-radius: var(--arp-radius) !important;
+    max-width: 90% !important;
+}
+
+.arp-msg--tool .arp-tool-name {
+    display: inline-block !important;
+    background: #1c2836 !important;
+    color: #ffffff !important;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+    font-size: 11px !important;
+    margin-bottom: 4px !important;
+}
+
+.arp-msg--error {
+    align-self: center !important;
+    background: #f8d7da !important;
+    color: #721c24 !important;
+    border: 1px solid #dc3545 !important;
+    text-align: center !important;
+    font-size: 13px !important;
+}
+
+.arp-typing {
+    align-self: flex-end !important;
+    background: #ffffff !important;
+    border: 1px solid var(--arp-border) !important;
+    border-radius: 12px !important;
+    padding: 10px 16px !important;
+    display: none !important;
+    gap: 6px !important;
+    align-items: center !important;
+}
+
+.arp-typing.active {
+    display: flex !important;
+}
+
+.arp-typing span {
+    width: 6px !important;
+    height: 6px !important;
+    background: var(--arp-primary-500) !important;
+    border-radius: 50% !important;
+    animation: arp-bounce 0.6s infinite alternate !important;
+}
+
+.arp-typing span:nth-child(2) { animation-delay: 0.2s !important; }
+.arp-typing span:nth-child(3) { animation-delay: 0.4s !important; }
+
+@keyframes arp-bounce {
+    to { opacity: 0.3; transform: translateY(-4px); }
+}
+
+.arp-chat-input-wrap {
+    display: flex !important;
+    padding: 12px !important;
+    gap: 8px !important;
+    border-top: 1px solid var(--arp-border) !important;
+    background: #ffffff !important;
+}
+
+.arp-chat-input {
+    flex: 1 !important;
+    padding: 10px 16px !important;
+    border: 1px solid var(--arp-border) !important;
+    border-radius: var(--arp-radius) !important;
+    font-size: 14px !important;
+    font-family: inherit !important;
+    resize: none !important;
+    direction: rtl !important;
+    outline: none !important;
+}
+
+.arp-chat-input:focus {
+    border-color: var(--arp-primary-500) !important;
+}
+
+.arp-chat-send {
+    background: var(--arp-primary-500) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: var(--arp-radius) !important;
+    padding: 10px 20px !important;
+    font-size: 14px !important;
+    font-family: inherit !important;
+    cursor: pointer !important;
+    white-space: nowrap !important;
+    min-height: 40px !important;
+}
+
+.arp-chat-send:hover {
+    background: var(--arp-primary-600) !important;
+}
+
+.arp-chat-send:disabled {
+    opacity: 0.5 !important;
+    cursor: not-allowed !important;
+}
+
+@media (max-width: 768px) {
+    .arp-chat-wrap {
+        margin: 8px auto !important;
+        border-radius: var(--arp-radius) !important;
+    }
+    .arp-chat-messages {
+        max-height: 60vh !important;
+        min-height: 240px !important;
+        padding: 12px !important;
+    }
+    .arp-chat-input {
+        min-width: 0 !important;
+    }
+    .arp-msg { max-width: 90% !important; }
+    .arp-chat-input-wrap { padding: 8px !important; }
+}

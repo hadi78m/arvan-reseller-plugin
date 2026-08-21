@@ -1,0 +1,273 @@
+/* 1. Import Vazirmatn Font */
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+/* 2. Sorkhab Design Tokens */
+:root {
+    --sorkhab-primary: #0066ff;
+    --sorkhab-primary-hover: #0052cc;
+    --sorkhab-dark: #1c2836;
+    --sorkhab-dark-header: #15202b;
+    --sorkhab-bg: #f4f6f8;
+    --sorkhab-surface: #ffffff;
+    --sorkhab-text: #2c3e50;
+    --sorkhab-text-muted: #6c757d;
+    --sorkhab-border: #e2e8f0;
+    --sorkhab-radius: 8px;
+    --sorkhab-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --sorkhab-font: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* 3. Isolated Scope Container */
+.arp-sorkhab-container {
+    font-family: var(--sorkhab-font) !important;
+    direction: rtl !important;
+    text-align: right !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: 0 15px !important;
+    box-sizing: border-box !important;
+    color: var(--sorkhab-text);
+}
+
+.arp-sorkhab-container * {
+    box-sizing: border-box !important;
+    font-family: var(--sorkhab-font) !important;
+}
+
+/* 4. Product Cards Grid System — Tailwind mobile-first breakpoints
+ *
+ *   Base (< 640px)  : 1 column   (phones)
+ *   sm  (≥ 640px)   : 2 columns  (tablets)
+ *   lg  (≥ 1024px)  : 3 columns  (laptops/desktops) — 4 for .lg\:grid-cols-4
+ *   xl  (≥ 1280px)  : 4 columns  (large desktops)
+ *
+ * Selectors carry the same specificity as the Tailwind-emulation rules in
+ * arp-frontend.css (.arp-wrap .grid.grid-cols-1 = 3 classes) so this file
+ * — loaded last — reliably wins the cascade. */
+.arp-sorkhab-container .arp-sorkhab-grid.grid {
+    display: grid !important;
+    grid-template-columns: repeat(1, minmax(0, 1fr)) !important;
+    gap: 24px !important;
+    margin-top: 20px !important;
+    width: 100% !important;
+}
+
+/* sm ≥ 640px — 2 columns */
+@media (min-width: 640px) {
+    .arp-sorkhab-container .arp-sorkhab-grid.grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+/* lg ≥ 1024px — 3 columns; grids marked lg:grid-cols-4 stay at 4 */
+@media (min-width: 1024px) {
+    .arp-sorkhab-container .arp-sorkhab-grid.grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+    .arp-sorkhab-container .arp-sorkhab-grid.grid.lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+}
+
+/* xl ≥ 1280px — 4 columns */
+@media (min-width: 1280px) {
+    .arp-sorkhab-container .arp-sorkhab-grid.grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+    .arp-sorkhab-container .arp-sorkhab-grid.grid.lg\:grid-cols-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    }
+}
+
+/* 5. Card Component */
+.arp-card {
+    background: var(--sorkhab-surface) !important;
+    border: 1px solid var(--sorkhab-border) !important;
+    border-radius: var(--sorkhab-radius) !important;
+    overflow: hidden !important;
+    box-shadow: var(--sorkhab-shadow) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+}
+
+.arp-card-header {
+    background: var(--sorkhab-dark) !important;
+    color: #ffffff !important;
+    padding: 20px !important;
+    text-align: center !important;
+}
+
+.arp-card-header h3 {
+    color: #ffffff !important;
+    margin: 0 0 8px 0 !important;
+    font-size: 1.25rem !important;
+}
+
+.arp-card-body {
+    background: var(--sorkhab-surface) !important;
+    padding: 24px !important;
+    flex-grow: 1 !important;
+}
+
+.arp-card-price {
+    font-size: 1.8rem !important;
+    font-weight: bold !important;
+    color: var(--sorkhab-primary) !important;
+    text-align: center !important;
+    margin: 15px 0 !important;
+}
+
+/* 6. Buttons */
+.arp-btn-primary {
+    background-color: var(--sorkhab-primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: var(--sorkhab-radius) !important;
+    padding: 12px 24px !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    width: 100% !important;
+    text-align: center !important;
+    text-decoration: none !important;
+    display: inline-block !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.arp-btn-primary:hover {
+    background-color: var(--sorkhab-primary-hover) !important;
+    color: #ffffff !important;
+}
+
+/* 7. Storefront — Professional store layout (header + nav + footer) */
+/* Full-size (edge-to-edge) store bar with a logical gap below the
+ * site's own header (admin bar / theme header). Content stays centered
+ * at 1440px inside via .arp-store-bar. */
+.arp-store-header {
+    background: var(--sorkhab-dark-header) !important;
+    color: #ffffff !important;
+    border-radius: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 20px 0 24px !important;
+    padding: 0 !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12) !important;
+}
+
+.arp-store-bar {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+    max-width: 1440px !important;
+    margin: 0 auto !important;
+    padding: 16px 24px !important;
+}
+
+.arp-store-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    text-decoration: none !important;
+}
+
+.arp-store-logo {
+    max-height: 48px !important;
+    width: auto !important;
+    display: block !important;
+}
+
+.arp-store-name {
+    font-weight: 800 !important;
+    font-size: 1.35rem !important;
+    color: #ffffff !important;
+}
+
+.arp-store-nav {
+    display: flex !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 4px !important;
+}
+
+.arp-store-nav-link {
+    color: #cbd5e1 !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    padding: 8px 14px !important;
+    border-radius: var(--sorkhab-radius) !important;
+    transition: all 0.2s ease !important;
+}
+
+.arp-store-nav-link:hover {
+    color: #ffffff !important;
+    background: rgba(255, 255, 255, 0.12) !important;
+}
+
+/* Store footer */
+.arp-store-footer {
+    display: grid !important;
+    grid-template-columns: 2fr 1fr 1fr !important;
+    gap: 24px !important;
+    background: var(--sorkhab-dark-header) !important;
+    color: #cbd5e1 !important;
+    padding: 28px 24px !important;
+    border-radius: var(--sorkhab-radius) !important;
+    margin-top: 28px !important;
+    font-size: 0.85rem !important;
+}
+
+.arp-store-footer-col {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 6px !important;
+    min-width: 0 !important;
+}
+
+.arp-store-footer-title {
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    font-size: 0.95rem !important;
+    margin-bottom: 4px !important;
+}
+
+.arp-store-footer p {
+    margin: 0 !important;
+    color: #cbd5e1 !important;
+    line-height: 1.7 !important;
+    white-space: pre-line !important;
+}
+
+.arp-store-contact {
+    white-space: pre-line !important;
+}
+
+.arp-store-footer-link {
+    color: #cbd5e1 !important;
+    text-decoration: none !important;
+    font-size: 0.85rem !important;
+    padding: 3px 0 !important;
+    transition: color 0.2s ease !important;
+}
+
+.arp-store-footer-link:hover {
+    color: #ffffff !important;
+}
+
+/* ── Responsive: Tablet / Mobile ─────────────────────────── */
+@media (max-width: 768px) {
+    .arp-store-bar {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+    .arp-store-nav {
+        width: 100% !important;
+        overflow-x: auto !important;
+    }
+    .arp-store-footer {
+        grid-template-columns: 1fr !important;
+    }
+}
