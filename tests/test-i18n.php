@@ -105,7 +105,10 @@ arp_i18n_assert(
  * ====================================================================== */
 echo "\n═══ TEST 4: POT file header validation ═══\n";
 
-$pot = arp_read( 'languages/arvan-reseller-plugin.pot' );
+// Normalize line endings (CRLF / lone CR → LF) so the regex assertions below
+// pass identically on Linux (LF) and Windows checkouts (autocrlf → CRLF).
+// The .mo binary is NOT normalized — raw bytes are needed for TEST 6.
+$pot = preg_replace( '/\r\n?/', "\n", arp_read( 'languages/arvan-reseller-plugin.pot' ) );
 
 arp_i18n_assert(
     strpos( $pot, 'X-Domain: arvan-reseller-plugin' ) !== false,
@@ -130,7 +133,7 @@ arp_i18n_assert(
  * ====================================================================== */
 echo "\n═══ TEST 5: PO file header validation ═══\n";
 
-$po = arp_read( 'languages/arvan-reseller-plugin-fa_IR.po' );
+$po = preg_replace( '/\r\n?/', "\n", arp_read( 'languages/arvan-reseller-plugin-fa_IR.po' ) );
 
 arp_i18n_assert(
     strpos( $po, 'Language: fa_IR' ) !== false,

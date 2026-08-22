@@ -1,4 +1,21 @@
 
+## 2026-08-22 — Wallet history: top-up/refund shown as negative debit
+
+- **باگ**: در نمای «تاریخچه» فرانت (`render_history`)، فقط `type === 'credit'` مثبت در نظر گرفته می‌شد؛ تراکنش‌های `topup` (و `refund`) که با `credit()` ثبت می‌شوند با نشان «برداشت»، رنگ قرمز و علامت منفی (مثل `-$50.00`) نمایش داده می‌شدند. پنل ادمین از قبل گروه‌بندی درست را داشت (`credit|topup|refund` مثبت، `debit|purchase|usage` منفی).
+- **اصلاح**: متد خصوصی `is_credit_type()` به `Arvan_Reseller_Gateway` اضافه شد و `render_history` از همان گروه‌بندی ادمین استفاده می‌کند → شارژ و بازگشت وجه حالا با `+` و نشان «اعتبار» سبز نمایش داده می‌شوند.
+- **تست**: `tests/test-gateway-topup.php` به ۲۳ تست رسید (TEST 4 — علامت‌های تاریخچه: `+$50.00` برای topup، نبود `-$50.00`، `-$20.00` برای debit، بج اعتبار/برداشت و رنگ‌ها).
+
+## 2026-08-22 — Wallet top-up bug: submit button had no real `name` attribute
+
+- **باگ شارژ کیف پول**: در فرم شارژ، `name="arp_topup_submit" value="1"` به‌عنوان پارامتر `$extra` به `btn_primary()` داده می‌شد — و `$extra` داخل attribute کلاس (class) الحاق می‌شود. نتیجه: دکمهٔ submit هیچ `name` واقعی نداشت، فرم بدون `arp_topup_submit` ارسال می‌شد و `handle_topup()` بی‌صدا در همان خط اول برمی‌گشت → نه شارژی انجام می‌شد و نه پیغامی (toast) نمایش داده می‌شد.
+- **اصلاح**: `btn_primary()` پارامتر سوم `$attrs` گرفت که attributeهای واقعی HTML را بعد از class رندر می‌کند؛ فراخوانی فرم شارژ به `'attrs'` منتقل شد. خروجی حالا: `<button type="submit" class="..." name="arp_topup_submit" value="1">`.
+- **تست**: `tests/test-gateway-topup.php` (**NEW** — 15 تست): markup دکمه (name واقعی + نبودن `name=` داخل class)، جریان کامل POST (شارژ ۵۰ → موجودی 50.0000 + لاگ تراکنش topup + toast موفقیت)، و گارد مبلغ نامعتبر (بدون شارژ، بدون پیغام).
+
+## 2026-08-22 — i18n test CRLF-tolerant
+
+- **مشکل**: `test-i18n.php` روی checkout ویندوز (autocrlf → CRLF) fail می‌شد — فایل‌های `.pot`/`.po` در git با LF ذخیره می‌شوند ولی روی دیسک CRLF می‌شوند و regex با لنگر `$` (`/^msgid ""$/m`) انتهای خط CRLF را قبول نمی‌کرد.
+- **اصلاح**: خواندن متن `.pot` و `.po` در تست با `preg_replace('/\r\n?/', "\n", …)` نرمال‌سازی شد (CRLF و lone CR → LF) تا همهٔ regexهای متنی مستقل از خط‌پایانی باشند. فایل باینری `.mo` دست‌نخورده می‌ماند (برای TEST 6 بایت خام لازم است). حالا ۴۵/۴۵ تست i18n در هر دو محیط LF و CRLF پاس می‌شوند.
+
 ## 2026-08-21 — Frontend Warning Fix + Floating Chat SVG/Personalization/Notifications + Admin Test-Pages Removal + Global Unread
 
 - **Wallet bug**: `adjust_balance()` تعریف `$abs_amount` را به ابتدای تابع منتقل کرد — قبل از آن فقط در شاخه debit تعریف می‌شد و هر credit باعث `Warning: Undefined variable $abs_amount` در فرانت می‌شد. رگرسیون: `tests/test-wallet.php` (NEW، 13 تست، بدون warning با `E_ALL`).

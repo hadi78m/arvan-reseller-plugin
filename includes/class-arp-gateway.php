@@ -142,9 +142,9 @@ final class Arvan_Reseller_Gateway {
     }
 
     /* ── primary ── Main CTA ───────────────────────────────── */
-    private static function btn_primary( string $text, string $extra = '' ): string {
+    private static function btn_primary( string $text, string $extra = '', string $attrs = '' ): string {
         $classes = self::btn_base( 'bg-primary-500 hover:bg-primary-600 active:bg-primary-700 text-white shadow-sm hover:shadow-btn rounded-xl border-0 ' . self::btn_md_classes() . ' ' . $extra );
-        return '<button type="submit" class="' . $classes . '">' . $text . '</button>';
+        return '<button type="submit" class="' . $classes . '"' . ( '' !== $attrs ? ' ' . $attrs : '' ) . '>' . $text . '</button>';
     }
 
     /* ── secondary ── Secondary action ─────────────────────── */
@@ -444,7 +444,7 @@ final class Arvan_Reseller_Gateway {
             <?php wp_nonce_field( 'arp_topup_' . $user_id, 'arp_topup_nonce' ); ?>
             <?php echo self::field_input( 'arp_topup_amount', __( 'Top-up Amount', 'arvan-reseller-plugin' ), 'number', '0.00', __( 'Enter amount to simulate a top-up payment.', 'arvan-reseller-plugin' ), '$' ); ?>
             <div class="flex items-center gap-3 pt-2">
-                <?php echo self::btn_primary( '💳 ' . esc_html__( 'Simulate Payment', 'arvan-reseller-plugin' ), 'name="arp_topup_submit" value="1"' ); ?>
+                <?php echo self::btn_primary( '💳 ' . esc_html__( 'Simulate Payment', 'arvan-reseller-plugin' ), '', 'name="arp_topup_submit" value="1"' ); ?>
             </div>
         </form>
         <?php
@@ -487,11 +487,12 @@ final class Arvan_Reseller_Gateway {
             ) );
 
             foreach ( $txns as $i => $txn ) {
-                $type_badge = 'credit' === $txn->type
+                $is_credit = self::is_credit_type( (string) $txn->type );
+                $type_badge = $is_credit
                     ? self::badge( __( 'Credit', 'arvan-reseller-plugin' ), 'success' )
                     : self::badge( __( 'Debit', 'arvan-reseller-plugin' ), 'danger' );
-                $amount_class = 'credit' === $txn->type ? 'text-success-600 font-bold' : 'text-danger-600 font-bold';
-                $amount_prefix = 'credit' === $txn->type ? '+' : '-';
+                $amount_class = $is_credit ? 'text-success-600 font-bold' : 'text-danger-600 font-bold';
+                $amount_prefix = $is_credit ? '+' : '-';
 
                 echo self::table_row( array(
                     '<span class="whitespace-nowrap">' . esc_html( $txn->created_at ) . '</span>',
@@ -510,6 +511,22 @@ final class Arvan_Reseller_Gateway {
         }
 
         echo self::section_close();
+    }
+
+    /* ================================================================
+     * Transaction classification
+     * ================================================================ */
+
+    /**
+     * Whether a transaction type represents money ADDED to the wallet.
+     *
+     * Top-ups (topup) and refunds (refund) are credited like 'credit', so the
+     * history view must show them with a positive sign — otherwise a top-up
+     * appears as a negative debit. Mirrors the admin wallet-log grouping
+     * (credit|topup|refund vs debit|purchase|usage).
+     */
+    private static function is_credit_type( string $type ): bool {
+        return in_array( $type, array( 'credit', 'topup', 'refund' ), true );
     }
 
     /* ================================================================
